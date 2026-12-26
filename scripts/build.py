@@ -10,6 +10,7 @@ from html.parser import HTMLParser
 
 HERE = Path(__file__).resolve().parents[1]
 DOCS = HERE / 'docs'
+STYLE_VERSION = hashlib.sha256((DOCS / 'style.css').read_bytes()).hexdigest()[:12]
 DATA = HERE / 'notes.json'
 TOPICS = {'speculative-decoding': '推测解码', 'interpretability': '可解释性',
           'safety': '安全', 'awards': '获奖论文'}
@@ -71,7 +72,7 @@ def page(name, key, content, crumbs=''):
 <title>{ESC(name)}</title>
 <link rel="canonical" href="{canonical}">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{root}style.css">
+<link rel="stylesheet" href="{root}style.css?v={STYLE_VERSION}">
 <script defer src="{root}site.js"></script>
 </head>
 <body>

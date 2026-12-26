@@ -1,6 +1,11 @@
 :root {
   --bg:#f7f8fa; --ink:#172b3c; --muted:#637385; --line:#e0e6ec;
-  --wire:#c9d4df; --orange:#b75231; --font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --wire:#c9d4df; --orange:#b75231; --font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --topic:500 14px/1.6 var(--font);
+  --label:400 13px/1.6 var(--font);
+  --paper-title:600 17px/1.46 var(--font);
+  --note:400 15px/1.9 var(--font);
+  -webkit-text-size-adjust:100%; text-size-adjust:100%;
 }
 * {box-sizing:border-box}
 body {margin:0; background:var(--bg); color:var(--ink); font:14px/1.6 var(--font); -webkit-font-smoothing:antialiased}
@@ -23,7 +28,7 @@ nav>span:nth-child(even) {color:#a0afbc}
 .elsewhere {gap:24px; font-size:13px; color:#4c6071}
 header a:hover,nav>a:not(.brand):hover,.open-pdf:hover,article a:hover {color:var(--orange)}
 .panel {border:1px solid var(--line); background:white; border-radius:9px; padding:24px 24px 26px}
-.heading span,.details,.tools>span {color:var(--muted); font-size:13px; font-variant-numeric:tabular-nums}
+.heading span,.details,.tools>span,.branch small,.annual small {color:var(--muted); font:var(--label); font-variant-numeric:tabular-nums}
 .year {scroll-margin-top:20px; margin-bottom:28px}
 .root {position:relative; text-align:center; font-size:24px; letter-spacing:.3px; margin:4px 0 42px; line-height:32px}
 .root:after {position:absolute; content:""; top:calc(100% + 6px); height:15px; left:50%; border-left:1.5px solid var(--wire)}
@@ -45,9 +50,10 @@ i {display:inline-block; width:7px; height:7px; background:var(--c); border-radi
 .branch li:before {content:""; position:absolute; width:14px; left:-19px; top:0; height:50%; border-bottom:1.5px solid var(--wire); border-left:1.5px solid var(--wire)}
 .branch li:last-child:before {border-radius:0 0 0 6px}
 .branch li:not(:last-child):after {content:""; position:absolute; left:-19px; top:50%; bottom:0; border-left:1.5px solid var(--wire)}
-.branch a {display:flex; align-items:center; gap:7px; border-radius:6px; padding:11px 7px 11px 9px; min-height:45px; font-weight:500; transition:background .15s}
-.branch small {font-size:12px; margin-left:auto; color:var(--muted); font-weight:400; white-space:nowrap}
-.branch .catalog {border-radius:4px; background:#f2f5f8; padding:1px 5px; font-size:11px}
+.branch a,.annual strong {font:var(--topic)}
+.branch a {display:flex; align-items:center; gap:7px; border-radius:6px; padding:11px 7px 11px 9px; min-height:45px; transition:background .15s}
+.branch small {margin-left:auto; white-space:nowrap}
+.branch .catalog {border-radius:4px; background:#f2f5f8; padding:1px 5px}
 .arrow {color:#8291a1; transition:transform .15s}
 .branch a:hover,.branch a:focus-visible,.branch a.related,.annual:hover,.annual:focus-visible,.annual.related {background:#f1f5f9}
 .branch a:hover,.annual:hover {color:var(--orange)}
@@ -57,8 +63,6 @@ a:hover .arrow {color:var(--orange); transform:translateX(2px)}
 .annual {display:flex; align-items:center; gap:15px; padding:14px; border-radius:7px}
 .annual .icon:first-child {width:25px; height:25px; stroke-width:1.45; color:#455d73}
 .annual span {display:grid; gap:2px}
-.annual strong {font-size:15px; font-weight:600}
-.annual small {font-size:12px; color:var(--muted)}
 .annual .arrow {margin-left:auto}
 .reader {max-width:1020px}
 .notes {padding:32px 44px 12px}
@@ -73,31 +77,29 @@ article {display:grid; grid-template-columns:43px minmax(0,1fr); padding:25px 0 
 article+article {border-top:1px solid var(--line)}
 article:target {background:#fffbf4; box-shadow:0 0 0 8px #fffbf4}
 article .number {font-size:13px; font-variant-numeric:tabular-nums; color:var(--muted); padding-top:2px; align-self:start}
-article h2 {font-size:17px; line-height:1.46; font-weight:600; overflow-wrap:anywhere}
+article h2 {font:var(--paper-title); overflow-wrap:anywhere}
 article h2 .tail {white-space:nowrap}
 .also {margin:10px 0; font-size:13px; color:var(--muted)}
 .also a {color:#226c9f; margin-left:12px}
 .also a:hover {text-decoration:underline}
 article h2 .icon {color:#748190; vertical-align:baseline; margin:0 0 -1px 6px}
-article p {font-size:15px; line-height:1.9; margin-top:10px; color:#374b5d; overflow-wrap:anywhere}
-article strong {font-weight:600; color:var(--ink)}
-.meta {margin-top:10px; flex-wrap:wrap; gap:8px 14px; color:#53677b; font-size:12px}
+article p {font:var(--note); margin-top:10px; color:#374b5d; overflow-wrap:anywhere}
+.meta {font:var(--label); margin-top:10px; flex-wrap:wrap; gap:8px 14px; color:#53677b}
 .tag {padding:2px 9px; border-radius:4px; background:#f0f4f7}
-.status {color:#8e522d}
-.marked,.marked p,.marked strong,.marked .tag {color:#b22222}
-.marked .tag {background:#fdf3f0}
+/* Render the notes' original emphasis in italics, including Chinese system fonts. */
+article p strong {font:inherit; font-style:italic; font-synthesis:style}
+.marked .number {position:relative}
+.marked .number:before {content:""; position:absolute; top:4px; left:-10px; bottom:2px; width:3px; border-radius:2px; background:#b22222}
 @media(max-width:1100px) {
   .wrap {padding:0 28px}
   .branch {padding:0 9px}
   .branch a {gap:5px; padding:11px 3px}
-  .branch small {font-size:11.5px}
   .annual-grid {gap:6px}
   .annual {padding:11px 8px; gap:10px}
 }
 @media(max-width:930px) {
   .wrap {padding:0 20px}
   .branch {padding:0 6px}
-  .branch a {font-size:13px}
   .branch .arrow {display:none}
   .panel {padding:21px 17px}
   .annual-grid {grid-template-columns:1fr 1fr}
@@ -109,7 +111,6 @@ article strong {font-weight:600; color:var(--ink)}
   .elsewhere {gap:14px; font-size:12px}
   .home .panel {padding:20px 18px}
   .heading h2 {font-size:16px}
-  .heading span {font-size:12px}
   .tree {display:block; margin:0 0 0 9px}
   .root {text-align:left; margin:20px 0 4px; font-size:20px}
   .root:after,.branch:after,.branch ul:after,.branch ul:before,.branch li:after,.branch li:before {display:none}
@@ -122,7 +123,6 @@ article strong {font-weight:600; color:var(--ink)}
   .branch ul {display:grid; grid-template-columns:1fr 1fr; gap:0 18px; margin:6px 0 0; padding:0}
   .branch li {padding:0}
   .branch a {gap:5px; padding:9px 2px; min-height:44px}
-  .branch small {font-size:12px}
   .branch .arrow {display:block; width:14px}
   .annual-grid {margin-top:12px}
   .annual {padding:10px; gap:10px}
@@ -132,8 +132,6 @@ article strong {font-weight:600; color:var(--ink)}
   .search {width:100%}
   .search input {font-size:16px; height:42px}
   article {grid-template-columns:31px minmax(0,1fr); padding:20px 0}
-  article h2 {font-size:16px}
-  article p {font-size:14px}
 }
 @media(max-width:510px) {
   .wrap {padding:0 12px}
@@ -142,16 +140,13 @@ article strong {font-weight:600; color:var(--ink)}
   .annual {padding:13px 4px; gap:14px}
   .annual .icon:first-child {height:21px; width:21px}
   .annual span {display:flex; align-items:center; gap:16px}
-  .annual strong {font-size:14px}
   .brand {font-size:17px}
   nav {gap:9px; font-size:13px}
   .notes {padding:18px 14px 4px}
   .notes h1 {font-size:20px}
   .branch ul {gap:0 13px}
   .branch .arrow {display:none}
-  .branch small {font-size:11.5px}
   .summaries {margin-top:16px}
-  .heading span {font-size:11.5px}
 }
 @media(max-width:350px) {
   .branch ul {grid-template-columns:1fr}
