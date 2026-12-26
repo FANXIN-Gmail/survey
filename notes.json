@@ -1,0 +1,4594 @@
+{
+  "2026/aaai/speculative-decoding": [
+    {
+      "title": "Steering Pretrained Drafters During Speculative Decoding",
+      "tag": "草稿质量",
+      "note": "verifier 在验证时已经隐含了一些“接下来应该生成什么”的信息，把这些信息提取出来，用来引导 pretrained drafter 下一轮草稿生成。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40255",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Scaling LLM Speculative Decoding: Non-Autoregressive Forecasting in Large-Batch Scenarios",
+      "tag": "草稿质量",
+      "note": "草稿模型本质上只需要生成有限长度的序列，我们提出了 SpecFormer，一种结合单向注意力和双向注意力机制的新型架构。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40576",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Talon: Breaking the Synchronization Barrier in Speculative Decoding with Hybrid Model-based and Retrieve-based Drafting",
+      "tag": "草稿效率",
+      "note": "**异步执行**，使草稿生成与验证能够并行推进，从而消除相互等待造成的同步瓶颈。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39266",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "AdaSpec: Adaptive Multilingual Speculative Decoding with Self-Synthesized Language-Aware Training and Vocabulary Simplification",
+      "tag": "草稿泛化",
+      "note": "利用大语言模型自身生成特定语言的指令数据，使低资源语言也能训练出专用的草稿模型。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40307",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Re-SpS: A Reinforcement Learning Approach to Speculative Sampling",
+      "tag": "草稿效率",
+      "note": "**根据当前上下文实时调整草稿树的超参数，在扩大候选探索范围带来的收益与额外计算开销之间取得平衡，从而最大化生成速度。**",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40625",
+      "status": "reviewed",
+      "highlight": true
+    },
+    {
+      "title": "Annealed Relaxation of Speculative Decoding for Faster Autoregressive Image Generation",
+      "tag": "验证条件",
+      "note": "放宽接受条件的推测解码建立了理论基础，并据此提出退火式推测解码方法。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39489",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/aaai/interpretability": [
+    {
+      "title": "Decoupling Knowledge and Reasoning in LLMs: An Exploration Using Cognitive Dual-System Theory",
+      "tag": "",
+      "note": "知识主要存在于网络的较低层，而推理主要发生在较高层。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40723",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Guess or Recall? Training CNNs to Classify and Localize Memorization in LLMs",
+      "tag": "",
+      "note": "分析现有分类体系中描述的不同记忆形式。\n\n第一类是模型利用语言建模能力“猜出”的记忆样本；\n\n第二类是由于训练集中高度重复而被“回忆出”的记忆样本；\n\n第三类是非记忆样本。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40304",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/aaai/safety": [
+    {
+      "title": "Bridging the Copyright Gap: Do Large Vision-Language Models Recognize and Respect Copyrighted Content?",
+      "tag": "",
+      "note": "即使是当前最先进的闭源 LVLM，在识别和尊重受版权保护的内容方面仍然存在显著不足，**即使输入中明确包含版权声明也是如此。**",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40910",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Safety Alignment of Large Language Models via Contrasting Safe and Harmful Distributions",
+      "tag": "",
+      "note": "基于优化的框架，用于生成两个方向相反的软系统提示（Soft System Prompts），以实现基于提示词的对比解码。\n\n- **安全保护提示（Safeguarding Prompt，SP）**：旨在促使模型生成更加安全的输出。\n- **对抗提示（Adversarial Prompt，AP）**：旨在激发模型潜在的有害生成倾向。\n\n两者形成强烈的对比，从而实现模型的安全对齐。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40785",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/aaai/awards": [
+    {
+      "title": "Model Change for Description Logic Concepts",
+      "tag": "Outstanding Paper",
+      "note": "**当 AI 获得新知识时，怎样修正原有的认知，同时尽可能保留原来正确的知识？**\n\n**先删除错误知识，再加入正确知识，并不一定能得到合理的新定义。**",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39008",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "LLM2CLIP: Powerful Language Model Unlocks Richer Cross-Modality Representation",
+      "tag": "Outstanding Paper",
+      "note": "用经过改造的 LLM 替换 CLIP 的文本编码器，再通过轻量级适配器与原有的视觉编码器对齐。",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37427",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/acl/speculative-decoding": [
+    {
+      "title": "Calibrated Speculative Decoding: Frequency-Guided Candidate Selection for Efficient Inference",
+      "tag": "验证条件",
+      "note": "恢复被标准验证过程丢弃的有效 token。",
+      "url": "https://aclanthology.org/2026.acl-long.1369/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "ConfSpec: Efficient Step-Level Speculative Reasoning via Confidence-Gated Verification",
+      "tag": "验证条件",
+      "note": "步骤级推测推理，可以直接接受草稿模型的高置信度判断，仅将不确定的情况选择性地交给大型目标模型进一步验证。",
+      "url": "https://aclanthology.org/2026.acl-long.1221/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "EDSD: Entropy-Driven Design for Faster Speculative Decoding",
+      "tag": "草稿质量",
+      "note": "将熵作为统一且可解释的信号，同时指导草稿模型的训练与架构设计。",
+      "url": "https://aclanthology.org/2026.acl-long.2145/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation",
+      "tag": "草稿效率",
+      "note": "基于视觉语言模型的高效 RAG 框架。\n\n引入推测解码流程。",
+      "url": "https://aclanthology.org/2026.acl-long.38/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "HCSpec: Two-Tier Horizontal Cascade Speculative Decoding for High-Efficiency Large Language Model Inference",
+      "tag": "草稿效率",
+      "note": "草稿生成的预期收益在最初几个位置之后会迅速下降。\n\n双级横向级联推测解码框架。",
+      "url": "https://aclanthology.org/2026.acl-long.353/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "HeteroSpec: Leveraging Contextual Heterogeneity for Efficient Speculative Decoding",
+      "tag": "验证条件",
+      "note": "根据候选的不确定性按比例分配验证计算资源。",
+      "url": "https://aclanthology.org/2026.acl-long.589/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Jakiro: Boosting Speculative Decoding via Decoupled MoE",
+      "tag": "草稿质量",
+      "note": "将解耦的混合专家模型（MoE）引入草稿模型，使不同专家能够基于不同的特征空间生成多样化的候选 token。",
+      "url": "https://aclanthology.org/2026.acl-long.487/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "LongSpec: Long-Context Lossless Speculative Decoding with Efficient Drafting and Verification",
+      "tag": "草稿效率",
+      "note": "然而，多数先进的推测解码方法使用短文本（通常少于 4K token）训练，难以适用于长上下文场景。",
+      "url": "https://aclanthology.org/2026.acl-long.83/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "See the Forest for the Trees: Loosely Speculative Decoding via Visual-Semantic Guidance for Efficient Inference of Video LLMs",
+      "tag": "验证条件",
+      "note": "生成内容中，少量与视觉相关的关键锚点需要严格验证，而大量与视觉无关的填充内容可以放宽验证条件。",
+      "url": "https://aclanthology.org/2026.acl-long.1087/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Sparrow: Text-Anchored Window Attention with Visual-Semantic Glimpsing for Speculative Decoding in Video LLMs",
+      "tag": "草稿效率",
+      "note": "视觉语义内化现象：在深层交互过程中，关键视觉语义已被隐式编码到文本隐藏状态中，使原始视觉输入在深层推理阶段存在结构性冗余。",
+      "url": "https://aclanthology.org/2026.acl-long.450/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "SSSD: Simply-Scalable Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "将轻量级 n-gram 匹配与硬件感知的推测策略相结合、无需训练的方法。",
+      "url": "https://aclanthology.org/2026.acl-long.1530/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "TokenTiming: A Dynamic Alignment Method for Universal Speculative Decoding Model Pairs",
+      "tag": "草稿泛用",
+      "note": "对草稿 token 序列重新编码，得到目标模型词表下的新 token 序列，再利用 DTW 建立映射，将概率分布迁移过去，以支持推测采样。",
+      "url": "https://aclanthology.org/2026.acl-long.1983/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "UniSpec: Training-Free Speculative Decoding for Robust LLM Acceleration Across Languages and Hardware",
+      "tag": "草稿泛用",
+      "note": "设备感知校准机制。\n\n置信度估计模块。\n\n改进的树扩展策略。",
+      "url": "https://aclanthology.org/2026.acl-long.285/",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/acl/interpretability": [
+    {
+      "title": "Different types of syntactic agreement recruit the same units within large language models",
+      "tag": "",
+      "note": "至关重要的一点是，不同类型的句法一致性（syntactic agreement，例如主谓一致、先行词与代词一致、限定词与名词一致）会调用重叠的单元集合，这表明“一致性”在 LLM 的表示空间中构成了一个具有实际意义的功能类别。",
+      "url": "https://aclanthology.org/2026.acl-long.7/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Rhetorical Questions in LLM Representations: A Linear Probing Study",
+      "tag": "",
+      "note": "“能被线性探针准确分类”并不意味着模型用同一个统一特征来表示这一概念。修辞疑问在 LLM 中更可能是由多个、依赖语境的表征方向共同编码的。",
+      "url": "https://aclanthology.org/2026.acl-long.5/",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/acl/safety": [
+    {
+      "title": "Protecting multimodal large language models against misleading visualizations",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.377/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Visual Self-Fulfilling Alignment: Shaping Safety-Oriented Personas via Threat-Related Images",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.490/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "USB: A COMPREHENSIVE AND UNIFIED SAFETY EVALUATION BENCHMARK FOR MULTIMODAL LARGE LANGUAGE MODELS",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.970/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Pruning Unsafe Tickets: A Resource-Efficient Framework for Safer and More Robust LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1209/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "The Side Effects of Being Smart: Safety Risks in MLLMs’ Multi-Image Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1710/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mitigating Safety Context Amnesia in Multimodal Reasoning Models via Intent-Guided Safety Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1821/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SafeMT: Multi-turn Safety for Multimodal Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1920/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "GAMBIT: A Gamified Jailbreak Framework for Multimodal Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.367/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DMN: A Compositional Framework for Jailbreaking Multimodal LLMs with Multi-Image Inputs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.514/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Reference Attack: A New Cross-Modal Jailbreaking Attack against Multimodal Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.812/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.833/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CrossGuard: Safeguarding MLLMs against Joint-Modal Implicit Malicious Attacks",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1178/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Functionality-Grounded Benchmark for Evaluating Web Agents in E-commerce Domains",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.68/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Don’t Click That: Teaching Web Agents to Resist Deceptive Interfaces",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.310/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "OS-Sentinel: Towards Safety-Enhanced Mobile GUI Agents via Hybrid Validation in Realistic Workflows",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.431/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Visual Inception: Compromising Long-term Planning in Agentic Recommenders via Multimodal Memory Poisoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.954/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1009/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "InquireMobile: Teaching VLM-based Mobile Agent to Request Human Assistance via Reinforcement Fine-Tuning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1487/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Efficiency Becomes a Vulnerability: Computational Cost Attacks on WebAgents",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1775/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Multimodal Safety Evaluation in Generative Agent Social Simulations",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1915/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "JARVIS or Ultron? A Survey on the Safety and Security Threats of Computer-Using Agents",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2106/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Retrievals Can Be Detrimental: Unveiling the Backdoor Vulnerability of Retrieval-Augmented Diffusion Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.242/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MM-PoisonRAG: Disrupting Multimodal RAG with Local and Global Knowledge Poisoning Attacks",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1558/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "One Single Hub Text Breaks CLIP: Identifying Vulnerabilities in Cross-Modal Encoders via Hubness",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2186/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Leave My Images Alone: Preventing Multi-Modal Large Language Models from Analyzing Images via Visual Prompt Injection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.72/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CoLA: A Choice Leakage Attack Framework to Expose Privacy Risks in Subset Training",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.733/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SGPVT: Self-Generated Proximal Visual Tokens for Mitigating Proximal Collateral Damage in MLLM Unlearning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.442/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LOTUS: Evolving Multimodal Unlearning via Hyperbolic Entailment and Lorentz Transport",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2195/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "UMMF: Protecting Copyright of Large Vision-Language Models through Unlearning-based Multimodal Memorization Fingerprint",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.429/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "VIGNETTE: Socially Grounded Bias Evaluation for Vision-Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.712/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Selective Test-Time Debiasing for CLIP via Reward Gating",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1320/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Measuring Social Bias in Vision-Language Models with Face-Only Counterfactuals from Real Photos",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1857/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Tears or Cheers? Benchmarking LLMs via Culturally Elicited Distinct Affective Responses",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1769/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Believing without Seeing: Quality Scores for Contextualizing Vision-Language Model Explanations",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.673/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Agentic Oversight via Dialectic Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1143/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "GuideDog: A Real-World Egocentric Multimodal Dataset for Blind and Low-Vision Accessibility-Aware Guidance",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.251/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Reasoning over Precedents Alongside Statutes: Case-Augmented Deliberative Alignment for LLM Safety",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.30/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Psychological Steering in LLMs: An Evaluation of Effectiveness and Trustworthiness",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.79/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Between a Rock and a Hard Place: The Tension Between Ethical Reasoning and Safety Alignment in LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.197/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Interpretable Safety Alignment via SAE-Constructed Low-Rank Subspace Adaptation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.215/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Reasoning Structure Matters for Safety Alignment of Reasoning Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.240/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLM-VA: Resolving the Jailbreak-Overrefusal Trade-off via Vector Alignment",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.260/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "FlexGuard: Continuous Risk Scoring for Strictness-Adaptive LLM Content Moderation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.263/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "StealthGraph: Exposing Domain-Specific Risks in LLMs through Knowledge-Graph-Guided Harmful Prompt Generation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.295/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Calibrating Inference Time Alignment with Sequence-level Risk Accumulation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.305/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Safety-Utility Conflicts Are Not Global: Surgical Alignment via Head-Level Diagnosis",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.340/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PAM: Enhancing General Alignment of Large Reasoning Models through Priority-Aware Metacognition",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.432/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CTRAP: Embedding Collapse Trap to Safeguard Large Language Models from Harmful Fine-Tuning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.455/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SGT: Securing Open-Source LLMs Against Malicious Fine-tuning via Safety Guidance Trigger",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.463/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "HarmRLVR: Weaponizing Verifiable Rewards for Harmful LLM Alignment",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.525/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Provably Safe Offline-to-Online RL: Decoupling Learning from Data-Driven Safety Enforcement",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.528/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SHAPE: Unifying Safety, Helpfulness and Pedagogy for Educational LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.529/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Knowing When Not to Answer: Lightweight KB-Aligned OOD Detection for Safe RAG",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.740/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Domain Generalizable AI Guardrails with Augmented Policy Training",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.748/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Why LLM Safety Guardrails Collapse After Fine-tuning: A Similarity Analysis Between Alignment and Fine-tuning Datasets",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.756/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Persona-Grounded Safety Evaluation of AI Companions in Multi-Turn Conversations",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.828/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "FineSteer: A Unified Framework for Fine-Grained Inference-Time Steering in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.852/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Preconditioned Test-Time Adaptation for Out-of-Distribution Debiasing in Narrative Generation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.919/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "How Should We Enhance the Safety of Large Reasoning Models: An Empirical Study",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.936/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Probing the Safety Robustness of LLMs in Latent Space",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.967/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "RST-Guarder: Enhancing Long-Context Robustness for Safeguards via RST Parsing and Probabilistic Inference",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1025/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Detoxification for LLM: From Dataset Itself",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1079/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Safeguarding LLM Fine-tuning via Push-Pull Distributional Alignment",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1083/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Safe-FedLLM: Delving into the Safety of Federated Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1120/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Efficiency Meets Safety: A Benchmark Security Analysis of KV Cache Compression in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1123/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Into the Gray Zone: Domain Contexts Can Blur LLM Safety Boundaries",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1139/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TriPlay-RL: Tri-Role Self-Play Reinforcement Learning for LLM Safety Alignment",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1216/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue Agents",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1260/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "OASIS: Mitigating Harmful Fine-tuning Attacks on LLMs via Orthogonal and Adaptive Safety Alignment Strategy",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1310/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "N-GLARE: An Non-Generative Latent Representation-Efficient LLM Safety Evaluator",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1334/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Detecting What Queries Seek: Steering LLM Safety with FFN Output Activation Monitoring",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1360/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Inverting the Shield: Systematically Generating Safety Tests from Policy Specifications",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1417/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ReasoningGuard: Safeguarding Large Reasoning Models with Inference-time Safety Aha Moments",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1453/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "HiddenGuard: Fine-Grained Safe Generation with Specialized Representation Router",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1482/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Resolving the Security-Auditability Dilemma with Auditable Latent Chain-of-Thought Alignment",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1570/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "More Thinking, Less Talking: Internalizing Deliberative Safety into LLM Parameters",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1572/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Can LLM Safety Be Ensured by Constraining Parameter Regions?",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1616/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SAME: Safety-Aware Model Editing Guided by Safety Transformation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1632/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Projecting Out the Malice: A Global Subspace Approach to LLM Detoxification",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1652/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Static Benchmarks: Synthesizing Harmful Content via Persona-based Simulation for Robust Evaluation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1741/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mitigating Over-Refusal in Aligned Large Language Models via Inference-Time Activation Energy",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1759/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Please refuse to answer me! Mitigating Over-Refusal in Large Language Models via Adaptive Contrastive Decoding",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1823/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLM Safety From Within: Detecting Harmful Content with Internal Representations",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1844/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LASA: Language-Agnostic Semantic Alignment at the Semantic Bottleneck for LLM Safety",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1913/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Lightweight Explainable Guardrail for Prompt Safety",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2017/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SafeConstellations: Mitigating Over-Refusals in LLMs Through Task-Aware Representation Steering",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2056/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "COMPASS: A Framework for Evaluating Organization-Specific Policy Alignment in LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2139/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Generalizing Trust: Weak-to-Strong Trustworthiness in Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2163/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Surface-Level Detection: Towards Cognitive-Driven Defense Against Jailbreak Attacks via Meta-Operations Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.125/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "JPU: Bridging Jailbreak Defense and Unlearning via On-Policy Path Rectification",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.348/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Enhancing the Transferability of Jailbreak Attacks on Large Language Models via Exploiting Reparameterization Invariance",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.357/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Defenses Against Prompt Attacks Learn Surface Heuristics",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.502/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "In-Context Representation Hijacking",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.768/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Activation-Guided Local Editing for Jailbreaking Attacks",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.801/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Red Teaming Large Reasoning Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1034/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SafetyMem: Adaptive Jailbreak Defense via Dual-Component Safety Memory",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1168/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Audio Jailbreak: An Open Comprehensive Benchmark for Jailbreaking Large Audio-Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1259/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "RedCoder: Automated Multi-Turn Red Teaming for Code LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1531/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Reasoning Hijacking: The Fragility of Reasoning Alignment in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1698/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1843/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "HarDBench: A Benchmark for Draft-Based Co-Authoring Jailbreak Attacks for Safe Human–LLM Collaborative Writing",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1893/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Retrieval-Augmented Defense: Adaptive and Controllable Jailbreak Prevention for Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1895/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Learning to Conceal Risk: Controllable Multi-turn Red Teaming for LLMs in the Financial Domain",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1903/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ARES: Adaptive Red-Teaming and End-to-End Repair of Policy-Reward System",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1985/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "AutoRAN: Automated Hijacking of Safety Reasoning in Large Reasoning Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1988/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SHARP: Self-adaptive Harmful Category-aware Prompt Generation for Black-box Jailbreaking",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2100/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2156/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Jailbreak-Zero: A Path to Pareto Optimal Red Teaming for Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2167/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Adaptive Instruction Composition for Automated LLM Red-Teaming",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2174/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TROJail: Trajectory-Level Optimization for Multi-Turn Large Language Model Jailbreaks with Process Rewards",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2220/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CachePrune: Teaching LLMs What Not to Follow via KV-Cache Editing",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.70/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Evo-Attacker: Memory-Augmented Reinforcement Learning for Long-Horizon Tool Attacks on LLM-MAS",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.330/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "VIGIL: Defending LLM Agents Against Tool-Stream Injection via Verify-Before-Commit",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.443/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ACIArena: Toward Unified Evaluation for Agent Cascading Injection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.457/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "XOXO: Stealthy Cross-Origin Context Poisoning Attacks against AI Coding Assistants",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.521/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.522/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When \"Correct\" Is Not Safe: Can We Trust Functionally Correct Patches Generated by Code Agents?",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.707/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Among Us: Measuring and Mitigating Malicious Contributions in Model Collaboration Systems",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.725/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CIA: Inferring the Communication Topology from LLM-based Multi-Agent Systems",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.815/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SecureVibeBench: Benchmarking Secure Vibe Coding of AI Agents via Reconstructing Vulnerability-Introducing Scenarios",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1107/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1197/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Explainable and Fine-Grained Safeguarding of LLM Multi-Agent Systems via Bi-Level Graph Anomaly Detection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1407/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1412/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1442/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SafeAgent: Safeguarding LLM Agents via an Automated Risk Simulator",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1501/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PIArena: A Platform for Prompt Injection Evaluation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1533/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Conjunctive Prompt Attacks in Multi-Agent LLM Systems",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1577/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "BlindGuard: Safeguarding LLM-based Multi-Agent Systems under Unknown Attacks",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1819/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Deep Research with Open-Domain Evaluation and Multi-Stage Guardrails for Safety",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2010/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Do LLM Agents Mirror Socio-Cognitive Effects in Power-Asymmetric Conversations?",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2202/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Toward Secure Tuning: Mitigating Security Risks from Instruction Fine-Tuning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.115/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Open Schrödinger’s Closed Box: Identifying Retrieval Augmented Generation in API-Accessible Large Language Model Services",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.208/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LogicPoison: Logical Attacks on Graph Retrieval-Augmented Generation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.252/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Detecting RAG Extraction Attack via Dual-Path Runtime Integrity Game",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.385/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MirageBackdoor: A Stealthy Attack that Induces Think-Well-Answer-Wrong Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.390/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Are LLMs Reliable Rankers? Rank Manipulation via Two-Stage Token Optimization",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.413/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Critical-CoT: A Robust Defense Framework against Reasoning-Level Backdoor Attacks in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.495/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Can Factual Opinions Be Edited (Manipulated) in Large Language Models?",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.627/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PARASITE: Conditional System Prompt Poisoning to Hijack LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.668/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Query-Efficient Agentic Graph Extraction Attacks on GraphRAG Systems",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.727/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "NaturalSloth: Revisiting Denial-of-Service Attacks on Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.901/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Backdoor Collapse: Eliminating Unknown Threats Via Known Backdoor Aggregation In Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.920/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Stop Hardening Everything: A Training-Free Neuron-Level Defense for Neural Ranking Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1076/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Merging Triggers, Breaking Backdoors: Defensive Poisoning for Instruction-Tuned Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1113/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1206/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "False Friends in the Shell: Unveiling the Emoticon Semantic Confusion in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1233/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1397/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Backdoors in RLVR: Jailbreak Backdoors in LLMs From Verifiable Reward",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1484/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "The Pitfalls of KV Cache Compression",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1926/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Activation Decomposition and Steering for LLM Backdoor Remediation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2025/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Route to Rome Attack: Directing LLM Routers to Expensive Models via Adversarial Suffix Optimization",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2051/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Your Inference Request Will Become a Black Box: Confidential Inference for Cloud-based Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.4/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "APPSI-139: A Parallel Corpus of English Application Privacy Policy Summarization and Interpretation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.168/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PII-Bench: Evaluating Query-Aware Privacy Protection Systems",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.227/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ContextLens: Modeling Imperfect Privacy and Safety Context for Legal Compliance",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.294/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SharedRequest: Privacy-Preserving Model-Agnostic Inference for Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.323/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.400/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PDR: A Plug-and-Play Positional Decay Framework for LLM Pre-training Data Detection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.562/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Powerful Training-Free Membership Inference Against Fine-Tuned Autoregressive Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.640/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Hyperion: Private Token Sampling with Homomorphic Encryption",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.644/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Protecting Bystander Privacy via Selective Hearing in Audio LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.693/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Subject-level Inference for Realistic Text Anonymization Evaluation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.778/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.839/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Agent-based Substructure Counting under Local Differential Privacy",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1032/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Gap-K%: Measuring Top-1 Prediction Gap for Detecting Pretraining Data",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1072/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PRISP: Privacy-Safe Few-Shot Personalization via Lightweight Adaptation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1146/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Towards Privacy-Preserving Large Language Model: Text-free Inference Through Alignment and Adaptation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1191/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "On the (In-)Security of the Shuffling Defense in the Transformer Secure Inference",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1341/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "De-Anonymization at Scale via Tournament-Style Attribution",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1489/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Do LLMs Really Memorize Personally Identifiable Information? Revisiting PII Leakage with a Cue-Controlled Memorization Framework",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1560/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "User Perceptions vs. Proxy LLM Judges: Privacy and Helpfulness in LLM Responses to Privacy-Sensitive Scenarios",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1645/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Robust Membership Inference for Large Language Models under Adversarial Generative Corruption",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1835/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Rendering Data Unlearnable by Exploiting LLM Alignment Mechanisms",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1885/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "FedMental: Evaluating Federated Learning for Mental Health Detection from Social Media Data",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1899/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SecureGate: Learning When to Reveal PII Safely via Token-Gated Dual-Adapters for Federated LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1972/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2130/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CRISP: Persistent Concept Unlearning via Sparse Autoencoders",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.82/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Erasing Without Remembering: Implicit Knowledge Forgetting in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.88/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CiPO: Counterfactual Unlearning for Large Reasoning Models through Iterative Preference Optimization",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.143/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Unlearners Can Lie: Evaluating and Improving Honesty in LLM Unlearning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.548/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Modeling LLM Unlearning as an Asymmetric Two-Task Learning Problem",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.890/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Maximizing Local Entropy Where It Matters: Prefix-Aware Localized LLM Unlearning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.893/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Knowledge Beyond Language: Bridging the Gap in Multilingual Machine Unlearning Evaluation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1105/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Forget What Matters, Keep the Rest: Selective Unlearning of Informative Tokens",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1175/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Decoding-Unlearning: Fact Forgetting via Entropy-Guided Inference",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1850/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CAP: Controllable Alignment Prompting for Unlearning in LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1882/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "REMIND: Memorization and Unlearning in LLMs Through the Lens of Input Loss Landscapes",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2215/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "QuantileMark: A Message-Symmetric Multi-bit Watermark for LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.308/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Protecting Language Models Against Unauthorized Distillation through Trace Rewriting",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.519/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Fingerprinting LLMs via Prompt Injection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.541/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "AgentMark: Utility-Preserving Behavioral Watermarking for Agents",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.573/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Locket: Robust Feature-Locking Technique for Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.626/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "XMark: Reliable Multi-Bit Watermarking for LLM-Generated Texts",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.672/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Distillation Traps and Guards: A Calibration Knob for LLM Distillability",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.908/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PROMPRINT: Prompt Fingerprinting via First-Token Response for LLM App Cloning Detection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1052/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ImF: Embedding an Implicit Fingerprint in Your Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1183/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Inhibitory Attacks on Backdoor-based Fingerprinting for Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1207/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "You Can Have a Second Chance: Unbiased and Multi-bit Watermarking for Diffusion Language Models with Regret-based Remasking",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1297/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SWAN: Semantic Watermarking with Abstract Meaning Representation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1681/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SSG: Logit-Balanced Vocabulary Partitioning for LLM Watermarking",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1702/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "From TDMA to CDMA: A Multi-bit Watermark for Diffusion Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1737/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Don’t Corrupt the Fact: A Trustworthy RAG Watermarking Framework based on Dual Factual Shield",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2075/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Linguistics-Aware LLM Watermarking via Syntactic Predictability",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2115/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Overcoming Copyright Barriers in Corpus Distribution Through Non-Reversible Hashing",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2149/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ReasMark: A Robust Watermark for Attributing LLM Reasoning Under Knowledge Distillation Attacks",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2185/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Game-Theoretic Negotiation Framework for Cross-Cultural Consensus",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.49/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SPAGBias: Uncovering and Tracing Structured Spatial Gender Bias in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.55/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Identifying Bias in Machine-generated Text Detection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.109/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DIA-HARM: Dialectal Disparities in Harmful Content Detection Across 50 English Dialects",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.144/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Common to Whom? Regional Cultural Commonsense and LLM Bias in India",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.249/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "All Languages Matter: Understanding and Mitigating Language Bias in Multilingual RAG",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.338/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Parity-Aware Byte-Pair Encoding: Improving Cross-lingual Fairness in Tokenization",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.342/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "GKnow: Measuring the Entanglement of Gender Bias and Factual Gender",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.466/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Stereotype Bias in a Bilingual Setting: A Culturally Grounded Evaluation in Kazakhstan",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.598/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Quantifying Metric and Model Agreement in Bias Evaluation of Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.769/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Controlling Distributional Bias in Multi-Round LLM Generation via KL-Optimized Fine-Tuning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.802/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Identity-Robust Language Model Generation via Content Integrity Preservation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.884/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Bigger Isn’t Better: A Comprehensive Fairness Evaluation of Political Bias in Multi-News Summarisation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.894/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "InsideOut: Measuring and Mitigating Insider–Outsider Bias in Interview Script Generation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1094/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Can Persona-Prompted LLMs Emulate Subgroup Values? An Empirical Analysis of Generalisability and Fairness in Cultural Alignment",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1127/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MED-COREASONER: Reducing Language Disparities in Medical Reasoning via Language-Informed Co-Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1140/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Fair-CCD: Mitigating Bias in Large Language Models for Tabular Classification Through Context-Contrastive Decoding",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1317/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1344/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Understanding and Mitigating Political Stance Cross-topic Generalization in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1374/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Understanding and Mitigating Bias Inheritance in LLM-based Data Augmentation on Downstream Tasks",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1408/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SAFO: Stable Adaptive Fairness Optimization for LLM-Based Social Survey Simulation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1458/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Confident, Calibrated, or Complicit: Safety Alignment and Ideological Bias in LLM Hate Speech Detection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1594/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Framing Political Bias in Multilingual LLMs Across Pakistani Languages",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1689/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "FairQE: Multi-Agent Framework for Mitigating Gender Bias in Translation Quality Estimation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1757/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "FAIRGAMER: Evaluating Social Biases in LLM-Based Video Game NPCs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2015/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Investigating Counterfactual Unfairness in LLMs towards Identities through Humor",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2041/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "One Persona, Many Cues, Different Results: How Sociodemographic Cues Impact LLM Personalization",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2079/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Multilingual Social Bias Benchmark Incorporating Thinking Processes",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2204/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ALIGN: Word Association Learning for Cultural Alignment in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.130/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Feeling Rules in Language Models: Mapping Norms of Emotional Appropriateness Across Roles, Institutions, and Intensity",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.462/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Language of Thought Shapes Output Diversity in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.628/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mind the Gap in Cultural Alignment: Task-Aware Culture Management for Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.766/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Value Benchmarks: Measuring Value-Structure Alignment in Large Language Models via Symmetric Q-Sorts",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.830/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DVMap: Fine-Grained Pluralistic Value Alignment via High-Consensus Demographic-Value Mapping",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.909/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Inertia in Moral and Value Judgments of Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1246/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LiveCultureBench: a Multi-Agent, Multi-Cultural Benchmark for Large Language Models in Dynamic Social Simulations",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1247/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CuMA: Aligning LLMs with Sparse Cultural Values via Demographic-Aware Mixture of Adapters",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1265/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "The “Knowledge–Behavior Gap” in Cultural Taboo Safety of Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1424/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "EthicMind: A Risk-Aware Framework for Ethical-Emotional Alignment in Multi-Turn Dialogue",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1569/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "AlignCultura: Towards Culturally Aligned Large Language Models?",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1762/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Where Paths Split: Localized, Calibrated Control of Moral Reasoning in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1933/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Evaluating Language Model Pluralism through In-the-wild Crowd Discussions",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1957/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Do Morals Guide How LLMs Think? The Role of Ethical Perspectives in General Problem Solving",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2002/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.270/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Correct Beliefs Collapse: Epistemic Resilience of LLMs under Clinical Pressure",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.395/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Sycophants in the Courtroom: Are LLMs Fragile to Juridical Authority and Evolving Legal Standards?",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.497/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Agent Reasoning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.650/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "To Lie or Not to Lie? Investigating The Biased Spread of Global Lies by LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.695/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.736/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Narrative License and Model Sycophancy in LLM Summaries of Scientific Work",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.746/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Good Arguments Against the People Pleasers: How Reasoning Mitigates (Yet Masks) LLM Sycophancy",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1126/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Understanding Emergent Misalignment via Feature Superposition Geometry",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1402/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Too Nice to Tell the Truth: Quantifying Agreeableness-Driven Sycophancy in Role-Playing Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1421/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Trajectory Signatures of Deception in Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1582/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Social Dynamics as Critical Vulnerabilities that Undermine Objective Decision-Making in LLM Collectives",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1756/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1770/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Quantifying and Mitigating Socially Desirable Responding in LLMs: A Desirability-Matched Graded Forced-Choice Psychometric Study",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1865/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Outcome Accuracy is Not Enough: Aligning the Reasoning Process of Reward Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1924/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Reasoning Traces Shape Outputs but Models Won’t Say So",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1986/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Feeling Right vs. Being Right: How AI Sycophancy Affects Value-Laden Deliberation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2046/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DialDefer: A Framework for Detecting and Mitigating LLM Dialogic Deference",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2067/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Make Mechanistic Interpretability Auditable: A Call to Develop Guidelines via Continuous Collaborative Reviewing",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.159/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "GenProve: Learning to Generate Text with Fine-Grained Provenance",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.228/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Tracing the Roots: A Multi-Agent Framework for Uncovering Data Lineage in Post-Training LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.435/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "AI use in American newspapers is widespread, uneven, and rarely disclosed",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.663/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "BadScientist: Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1134/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLMSurgeon: Diagnosing Data Mixture of Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1964/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Knowledge without Wisdom: Measuring Misalignment between LLMs and Intended Impact",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2171/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Apertus: Democratizing Open and Compliant LLMs for Global Language Environments",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2172/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "HalluCitation Matters: Revealing the Impact of Hallucinated References with 300 Hallucinated Papers in ACL Conferences",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2189/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Responsible Evaluation of AI for Mental Health",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.347/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mitigating Legal Hallucinations via Symbolic Constraints and Analogical Precedents",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.633/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "From Answers to Arguments: Toward Trustworthy Clinical Diagnostic Reasoning with Toulmin-Guided Curriculum Goal-Conditioned Learning",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.637/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MediEval: A Unified Medical Benchmark for Patient-Contextual and Knowledge-Grounded Reasoning in LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.734/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Cognitive Policy-Driven LLM for Diagnosis and Intervention of Cognitive Distortions in Emotional Support Conversation",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.806/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Achieving Multi-Hop Calculation and Safe Abstention in Financial Numerical Reasoning by Metric Graph Constrained LLMs",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1273/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLMs (Almost) Never Abstain Under Medical Uncertainty",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1365/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "From Language to Driving: A Dual-Loop SLM-Enhanced Framework for Multi-Planner Scheduling via a Domain-Specific Language",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1381/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CURA: Clinical Uncertainty Risk Alignment for Language Model–Based Risk Prediction",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1567/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ProMedical: Hierarchical Fine-Grained Criteria Modeling for Medical LLM Alignment via Explicit Injection",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1714/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond the Leaderboard: Rethinking Medical Benchmarks for Large Language Models",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1996/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Evaluating Structure-Aware Retrieval and Safety in Statute-Centric Legal QA",
+      "tag": "直接相关",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2112/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Single-View Detection: A Dual-Space Reasoning Framework for Interpretable Harmful Meme Understanding",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.480/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "All Changes May Have Invariant Principles: Improving Ever-Shifting Harmful Meme Detection via Design Concept Reproduction",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.800/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PluRule: A Benchmark for Moderating Pluralistic Communities on Social Media",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1590/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1316/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Generating Attribution Reports for Manipulated Facial Images: A Dataset and Baseline",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1405/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "UMPIRE: Unveiling LLM-generated Posts via Redundant Expressions",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1427/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "What’s Left Unsaid? Detecting and Correcting Misleading Omissions in Multimodal News Previews",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.293/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Is this chart lying to me? Automating the detection of misleading visualizations",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.398/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Steganography Beyond Pixels: Reimagining Image Steganography as Cross-Modal Linguistic Communication",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1030/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Theoretically Grounded Approach to Summarizing Conversation Dynamics for Forecasting the Derailment of Online Conversations",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.243/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TAMA: Target-Aware Multilingual Abuse Detection by Cascaded Conditional Multi-Task Learning",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.811/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLM-Based Multi-Task Bangla Hate Speech Detection: Type, Severity, and Target",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1565/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SMARTER: A Data-efficient Framework to Improve Toxicity Detection with Explanation via Self-augmenting Large Language Models",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1584/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "New Terms, New Toxicity: Consensus-based Chinese Neologism Toxicity Detection via Search-Augmented LLMs",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1602/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Reinforcement Learning–Guided Adaptive Tuning for Out-of-Distribution Harmful Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1623/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CHAIRO: Contextual Hierarchical Analogical Induction and Reasoning Optimization for LLMs",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1692/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When in Doubt, Consult: Expert Debate for Sexism Detection via Confidence-Based Routing",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1936/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Wait! There’s a Way Out: A Decision Mechanism for Forecasting Conversational Derailment",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1943/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "BanHADEX: Towards Explainable HAte Speech Detection in Bangla Using Human Annotated EXplanation",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2022/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "RV-HATE: Reinforced Multi-Module Voting for Implicit Hate Speech Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2104/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Breaking the Generator Barrier: Disentangled Representation for Generalizable AI-Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.120/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DMHM: Density-aware Manifold Learning and Hybrid Mahalanobis Energy for LLMs-generated Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.180/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.235/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Who Wrote This Line? Evaluating the Detection of LLM-Generated Classical Chinese Poetry",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.245/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Verifiable LLM-Generated Text Detection via Projected Semantic-Structural Distributions",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.638/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Is Human-Like Text Liked by Humans? Multilingual Human Detection and Preference Against AI",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.639/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Data-Centric Approach to Generalizable Speech Deepfake Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.796/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LAMCL: A Length-aware Momentum Contrastive Learning Framework for Multiscale Machine-Revised Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1118/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Exons-Detect: Identifying and Amplifying Exonic Tokens via Hidden-State Discrepancy for Robust AI-Generated Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1211/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CoCoNUTS: Concentrating on Content while Neglecting Uninformative Textual Styles for AI-Generated Peer Review Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1240/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Can AI-Generated Persuasion Be Detected? Persuaficial Benchmark and AI vs. Human Linguistic Differences",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1433/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLM-Generated Text May Harm Your Retrieval! A Robust Detection Strategy for Retrieval-Augmented Generation",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1475/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Zero-Shot Detection of LLM-Generated Text using Temperature Sensitivity",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1748/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1773/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CodeRipple: Wavelet-Based Detection of LLM-Generated Code",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1777/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Personalization Tricks Detectors: The Feature-Inversion Trap in Machine-Generated Text Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1998/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Explainable Disentangled Representation Learning for Generalizable Authorship Attribution in the Era of Generative AI",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2018/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Authorship Attribution in Multilingual Machine-Generated Texts",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2091/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Misinformation Speaks and Converses: Rethinking Fact-Checking in Audio Platforms",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.93/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mask-to-Correct+: Leveraging Retriever Diversity for Masking-guided Faithful Fact Correction",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.175/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "REFLEX: Self-Refining Explainable Fact-Checking via Verdict-Anchored Style Control",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.202/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.233/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Par-ITA: Benchmarking Seq2Seq and LLMs on a Human-Supervised Parallel Corpus for Italian Hyperpartisan Neutralization",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.253/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "All That Glisters Is Not Gold: A Benchmark for Reference-Free Counterfactual Financial Misinformation Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.492/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LiveFact: A Dynamic, Time-Aware Benchmark for LLM-Driven Fake News Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.546/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Among Us: Language of Conspiracy Theorists on Mainstream Reddit",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.593/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "BiMind: A Dual-Head Reasoning Model with Attention-Geometry Adapter for Incorrect Information Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.713/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CaseFacts: A Benchmark for Legal Fact-Checking and Precedent Retrieval",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.785/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TrendFact: A Benchmark Towards Hotspot Perception in Automatic Fact-Checking",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1219/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Multilingual and Cross-Lingual Citation Needed Detection on Wikipedia for Lower-Resource Languages",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1291/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Exploring and Distilling Multi-Dimensional Clues for Interpretable Social Bot Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1338/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Static Artifacts: An Evolutionary Framework for Synthetic Claim Generation",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1548/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "KinyaProp: Fine-Grained Propaganda Annotation in Kinyarwanda",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1580/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ClaimDB: A Fact Verification Benchmark over Large Structured Data",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1589/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Explaining Sources of Uncertainty in Automated Fact-Checking",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2110/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DiNO: Disinformation Narrative Observer",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2160/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Tackling the Root of Misinformation by Teaching Laypeople about Logical Fallacies via Socratic Questioning and Critical Argumentation",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2209/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Efficient Provably Secure Linguistic Steganography via Range Coding",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.39/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Anchored Sliding Window: Toward Robust and Imperceptible Linguistic Steganography",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.44/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MulVul: Retrieval-augmented Multi-Agent Code Vulnerability Detection via Cross-Model Prompt Evolution",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.391/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CoQuIR: A Comprehensive Benchmark for Code Quality-Aware Information Retrieval",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.512/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "From Trust to Compromise: Outcome-Verified LLM Phishing Simulation and Real-Time Defense",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.543/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DeepGuard: Secure Code Generation via Multi-Layer Semantic Aggregation",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.907/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Understanding Structured Financial Data with LLMs: A Case Study on Fraud Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1071/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SAFE-QAQ: End-to-End Slow-Thinking Audio-Text Fraud Detection via Reinforcement Learning",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1201/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "VerilogLAVD: LLM-Aided Pattern Generation for Verilog CWE Detection",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1304/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SeCuRepair: Semantics-Aligned, Curriculum-Driven, and Reasoning-Enhanced Vulnerability Repair Framework",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1481/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "EVM-QuestBench: An Execution-Grounded Benchmark for Natural-Language Transaction Code Generation",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1642/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Towards Trustworthy Smart Contract Synthesis: A Multi-Agent Framework with Lean-Based Verification",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1836/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LogicEval: A Systematic Framework for Evaluating Automated Repair Techniques for Logical Vulnerabilities in Real-World Software",
+      "tag": "安全应用",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2136/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.89/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Revisit What You See: Revealing Visual Semantics in Vision Tokens to Guide LVLM Decoding",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.262/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SceneAlign: Aligning Multimodal Reasoning to Scene Graphs in Complex Visual Scenes",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.779/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PAR: Training-Free Positional Perturbation and Attention Recycling for Faithful OCR",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1065/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1078/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mitigating Action-Relation Hallucinations in LVLMs via Relation-aware Visual Enhancement",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1142/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Benchmarking Deflection and Hallucination in Large Vision-Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1307/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "FactVerse: A Benchmark for Factual Consistency in Interleaved Image–Text Generation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1323/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DiVE: Decoupling Intra-layer Visual Evidence for Mitigating Hallucinations in Large Vision-Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1742/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1782/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Vision-Language Introspection: Mitigating Overconfident Hallucinations in MLLMs via Interpretable Bi-Causal Steering",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1784/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mechanisms of Prompt-Induced Hallucination in Vision–Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1941/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Through the Magnifying Glass: Adaptive Perception Magnification for Hallucination-Free VLM Decoding",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2059/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2074/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CEBC: Conformal Evidence-Bounded Control for Low-Hallucination Vision–Language Generation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2142/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Vision-Language Models Judge Without Seeing: Exposing Informativeness Bias",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.703/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "IGenBench: Benchmarking the Reliability of Text-to-Infographic Generation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1713/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MMAC: A Multilingual, Multimodal Alignment Framework for Cultural Grounding Evaluation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.989/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Stable Language Guidance for Vision–Language–Action Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.190/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Visual Attention Reasoning via Hierarchical Search and Self-Verification",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.406/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "GrAInS: Gradient-based Attribution for Inference-Time Steering of LLMs and VLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2159/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PrefixNLI: Detecting Factual Inconsistencies as Soon as They Arise",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.63/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Logic Matters in Lightweight Hallucination Classification for RAG System",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.73/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.203/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Demystifying Uncertainty in LLMs: Active Calibration between Concepts and Human Evaluations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.259/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.282/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.286/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LAFaCT: Attribution-based Localization and Focused Sequential Analysis of Fact-Critical Tokens for Hallucination Detection",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.312/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "The Reasoning Trap: How Enhancing LLM Reasoning Amplifies Tool Hallucination",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.376/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "AGSC: Adaptive Granularity and Semantic Clustering for Uncertainty Quantification in Long-text Generation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.434/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Noise: Characterizing Creative Potential in Unverifiable LLM Hallucinations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.554/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ReFEree: Reference-Free and Fine-Grained Method for Evaluating Factual Consistency in Real-World Code Summarization",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.653/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.680/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Hallucination Detection in LLMs with Topological Divergence on Attention Graphs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.704/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "HAT: Hallucination Annotation for Translation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.721/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "RFS-Guard: Detecting Reasoning Hallucinations via Cross-Phase Routing Focus in Large Reasoning Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.885/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ReFL: Reflective Feedback Learning for Hallucination Detection of Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.899/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Why LLMs Hallucinate on Structured Knowledge: A Mechanistic Analysis of Reasoning over Linearized Representations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.914/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "The Digital Dunning-Kruger Effect: Decoupling Hallucinations via Geometric Hidden-state Observation for Semantic Truthfulness",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.993/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TPA: Next Token Probability Attribution for Detecting Hallucinations in RAG",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1159/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Two Pathways to Truthfulness: On the Intrinsic Encoding of LLM Hallucinations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1173/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Re3: Relevance & Recency Retrieval for Mitigating Temporal Hallucination",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1180/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1188/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Latent Attention Denoising: A Training-Free Energy-Based Framework for Mitigating Hallucinations in Vision-Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1327/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLMs as Knowledge Graph Refiners: Mitigating Factual Inconsistencies in Generative Knowledge Extraction",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1353/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Attribution, Citation, and Quotation: A Survey of Evidence-based Text Generation with Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1430/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Teaching Language Models to Check Grounded Claim Factuality with Human Test-Taking Strategies",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1468/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Stress Testing Factual Consistency Metrics for Long-Document Summarization",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1472/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "RLSeek: Evidence-Grounded Reasoning for RAG Hallucination Detection",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1492/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LoVeC: Reinforcement Learning for Better Verbalized Confidence in Long-Form Generation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1539/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Anchoring the Cache: Mitigating Contextual Hallucination in KV-Compressed Long-Context Summarization",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1542/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PRISM: Probing Reasoning, Instruction, and Source Memory in LLM Hallucinations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1551/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ART: Attention Replacement Technique to Improve Factuality in LLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1571/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1586/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "HalluAudio: A Comprehensive Benchmark for Hallucination Detection in Large Audio-Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1797/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Knowledge Injection Exists in MoE? Exploring Expert-Aware Contrast Decoding in MoE for Mitigating LLMs’ Hallucinations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1824/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MARCH: Multi-Agent Reinforced Check for Hallucination",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1828/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "KnowRL: Exploring Knowledgeable Reinforcement Learning for Factuality",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1840/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Learning Uncertainty from Sequential Internal Dispersion in Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1862/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CAR-bench: Evaluating the Consistency and Limit-Awareness of LLM Agents under Real-World Uncertainty",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1886/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "VISTA: Verification In Sequential Turn-based Assessment",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1890/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "From Proof to Program: Characterizing Tool-Induced Reasoning Hallucinations in Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1951/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "How Long Reasoning Chains Influence LLMs’ Judgment of Answer Factuality",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2082/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "FactCorrector: A Graph-Inspired Approach to Long-Form Factuality Correction of Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2147/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TEA-Bench: A Systematic Benchmarking of Tool-enhanced Emotional Support Dialogue Agent",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2152/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "What About the Scene With the Hitler Reference? HAUNT: A Framework to Probe LLMs’ Self-consistency in Closed Domains Via Adversarial Nudge",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2169/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Awakening Dormant Experts:Counterfactual Routing to Mitigate MoE Hallucinations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2187/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Bias Fitting to Mitigate Length Bias of Reward Model in RLHF",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.133/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "RADO: Reasoning Audit-Driven Optimization for Rigorous Reasoning in High-Stakes Domains",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.213/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Towards Order Fairness: Mitigating LLMs Order Sensitivity through Dual Group Advantage Optimization",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.219/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Faithful Serum: Mitigating the Faithfulness Gap in Textual Explanations of LLM Decisions via Attribution Guidance",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.300/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Teach a Reward Model to Correct Itself: Reward Guided Adversarial Failure Discovery for Robust Reward Modeling",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.418/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "The Confidence Dichotomy: Analyzing and Mitigating Miscalibration in Tool-Use Agents",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.520/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Beyond \"I Don’t Know\": Evaluating LLM Self-Awareness in Discriminating Data and Model Uncertainty",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.547/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PRISM: Probabilistic Reward Model with Inherent Structural Modeling",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.563/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Answering the Wrong Question: Reasoning Trace Inversion for Abstention in LLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.608/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "BenchMarker: An Education-Inspired Toolkit for Highlighting Flaws in Multiple-Choice Benchmarks",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.719/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.738/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Calibration-Aware Policy Optimization for Reasoning LLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.836/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Curing Miracle Steps in LLM Mathematical Reasoning with Rubric Rewards",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.844/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "SPENCE: A Syntactic Probe for Detecting Contamination in NL2SQL Benchmarks",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.926/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LLMEval-Fair: A Large-Scale Longitudinal Study on Robust and Fair Evaluation of Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.972/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Debiasing Reward Models via Causally Motivated Inference-Time Intervention",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1029/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TinyJudge: Unverifiable Constraint Alignment via Lightweight Specialist Ensembles",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1204/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Inflated Excellence or True Performance? Rethinking Medical Diagnostic Benchmarks with Dynamic Evaluation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1218/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Controllable Contamination Detection for Reliable LLM Evaluation with Statistical Guarantees",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1390/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Verify Before You Commit: Towards Faithful Reasoning in LLM Agents via Self-Auditing",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1440/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Label Effects: Shared Heuristic Reliance in Trust Assessment by Humans and LLM-as-a-Judge",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1495/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Observations and Remedies for Large Language Model Bias in Self-Consuming Performative Loop",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1561/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "TrustTable: A Neuro-Symbolic Auditing Framework for Faithful Table QA",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1612/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mitigating Selection Bias in Large Language Models via Permutation-Aware GRPO",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1621/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Test of Time: Rethinking Temporal Signal of Benchmark Contamination",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1693/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Confidence Should Be Calibrated More Than One Turn Deep",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1787/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ConsistRM: Improving Generative Reward Models via Consistency-Aware Self-Training",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1830/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Benchmarks Leak: Inference-Time Decontamination for LLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2071/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Thinking-Based Non-Thinking: Solving the Reward Hacking Problem in Training Hybrid Reasoning Models via Reinforcement Learning",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2122/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2217/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MORPHOGEN: A Multilingual Benchmark for Evaluating Gender-Aware Morphological Generation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.105/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "It’s Not What You Say, It’s How You Say It: Evaluating LLM Responses to Expressions of Belief",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.142/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Mind the (DH) Gap! A Contrast in Risky Choices Between Reasoning and Conversational LLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.479/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Limited Linguistic Diversity in Embodied AI Datasets",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.507/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Losing our Tail, Again: (Un)Natural Selection & Multilingual LLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.532/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Measuring What Matters!! Assessing Therapeutic Principles in Mental-Health Conversation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.731/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Are they lovers or friends? Evaluating LLMs’ Social Reasoning in English and Korean Dialogues",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1074/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Truth or Sophistry? LoFa: A Benchmark for LLM Robustness Against Logical Fallacies",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1112/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Know Your Place: Diagnosing Implicit Social Adaptation Failures in Chinese Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1148/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "EIFFEL: a novel benchmark to measure bias of English heavy training on French idiomatic expressions",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1326/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Why Are We Moral? An LLM-based Agent Simulation Approach to the Study of Moral Evolution",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1339/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1443/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "From Naturalness to Norms: Interactional Cultural Competence for SpeechLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1466/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Alexandria: A Multi-Domain Dialectal Arabic Machine Translation Dataset for Culturally Inclusive and Linguistically Diverse LLMs",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1503/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1504/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "MedEinst: Benchmarking the Einstellung Effect in Medical LLMs through Counterfactual Differential Diagnosis",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1847/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Modeling Annotator Disagreement with Demographic-Aware Experts and Synthetic Perspectives",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1914/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "PRBench: Large-Scale Expert Rubrics for Evaluating High-Stakes Professional Reasoning",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1958/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "How do Role Models Shape Collective Morality? Exemplar-Driven Moral Learning in Multi-Agent Simulation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1992/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Synthia: Scalable Grounded Persona Generation from Social Media Data",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2134/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Reasoning Is Not All You Need: Examining LLMs for Multi-Turn Mental Health Conversations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2164/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.709/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Tracing Logit Trajectories Across Layer Depth: Dataset-Level Explainability for Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.809/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Aligning Agents via Planning: A Benchmark for Trajectory-Level Reward Modeling",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1062/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Gradient-Guided Multi-Judge Prompt Optimization",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1089/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Embracing Anisotropy: Turning Massive Activations into Interpretable Control Knobs for Large Language Models",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1380/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "A Multi-Agent Framework for High-Interaction Terminal Simulation",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1515/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "NeuralFSM: Adaptive Multi-Agent Coordination via Learning Finite-State Execution Policy",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1543/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Diversity in Unity, Theory in Practice: Hierarchical Multitask Benchmarks for Chinese Minority Languages",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1684/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Still Between Us? Evaluating and Improving Voice Assistant Robustness to Third-Party Interruptions",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.1902/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "EdgeFormer: Latency-Aware Collaborative Multi-Head Attention of Transformer Inference in Edge Networks",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2007/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "CHOIR: Harmonizing Structured Persona Diversity for Robust Collaborative LLM Reasoning",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2175/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2192/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ReasonAny: Incorporating Reasoning Capability to Any Model via Simple and Effective Model Merging",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2201/",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Look Within or Beyond? A Theoretical Comparison Between Parameter-Efficient and Full Fine-Tuning",
+      "tag": "相邻研究",
+      "note": "",
+      "url": "https://aclanthology.org/2026.acl-long.2208/",
+      "status": "pending",
+      "highlight": false
+    }
+  ],
+  "2026/emnlp/speculative-decoding": [
+    {
+      "title": "AdaPLD: Adaptive Retrieval and Reuse for Efficient Model-Free Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "优先进行词面匹配，未命中时以语义相似度检索，并构造多条候选续写作为草稿。",
+      "url": "https://aclanthology.org/2026.emnlp-main.1339/",
+      "status": "abstract",
+      "highlight": false
+    },
+    {
+      "title": "AgentSpec: Speculative Decoding for Batch Inference of LLM Agents",
+      "tag": "草稿效率",
+      "note": "将推测限定在智能体工作流中语义连贯的片段内，减少无关语义路径的草稿生成，从而实现极低的拒绝率。",
+      "url": "https://aclanthology.org/2026.emnlp-main.585/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "AsymSpec: Context-Asymmetric Speculative Decoding for Agentic LLMs",
+      "tag": "验证条件",
+      "note": "轻量级草稿模型读取完整输入，而大型验证模型仅处理压缩后的输入。",
+      "url": "https://aclanthology.org/2026.emnlp-main.2311/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Beyond Tokens: Semantic-Aware Speculative Decoding for Efficient Inference by Probing Internal States",
+      "tag": "验证条件",
+      "note": "忽略了语义等价性，即不同的词元序列可能表达相同的含义，因此会产生不必要的拒绝，降低效率。\n\n以完整的语义序列作为验证对象，而非单个词元。",
+      "url": "https://aclanthology.org/2026.emnlp-main.123/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Calibrated Tree-Structured Speculative Decoding: Mitigating Overconfidence via Path-Level Calibration",
+      "tag": "草稿质量",
+      "note": "树结构推测解码（CATS-SD），一种面向树结构置信度校准的训练框架。",
+      "url": "https://aclanthology.org/2026.emnlp-main.80/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "DART: Low-Latency Parallel Drafting with Continuity-Aware Tree Pruning for Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "基于目标模型的隐藏状态，在单次前向传播中，并行预测多个未来掩码位置的 logits，从而在保持轻量化设计的同时，消除草稿模型中的自回归逐步生成过程。",
+      "url": "https://aclanthology.org/2026.emnlp-main.492/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "DFlare: Scaling Up Draft Capacity for Block Diffusion Speculative Decoding",
+      "tag": "草稿质量",
+      "note": "通过轻量级的逐层融合机制，缓解 DFlash 中条件信息输入过于狭窄的瓶颈：每个草稿层都通过自身的可学习组合，融合来自较多目标层的表示，并通过注意力机制利用融合结果，额外开销几乎可以忽略。",
+      "url": "https://aclanthology.org/2026.emnlp-main.1503/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Domino: Decoupling Causal Modeling from Autoregressive Drafting in Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "将因果依赖建模与高成本的自回归草稿生成过程解耦的推测解码框架。",
+      "url": "https://aclanthology.org/2026.emnlp-main.1015/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Draft-OPD: On-Policy Distillation for Speculative Draft Models",
+      "tag": "草稿质量",
+      "note": "同策略蒸馏（On-Policy Distillation，OPD），即让目标模型在草稿模型自身生成过程所产生的状态上提供监督。\n\n利用目标模型辅助的轨迹生成，获得稳定的后续序列，再从验证阶段暴露出的错误位置重新进行草稿生成",
+      "url": "https://aclanthology.org/2026.emnlp-main.1139/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "ECHO: Early-layer Collaborative Hierarchical Orchestration with Bonus Logits in Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "利用大语言模型不同层之间功能差异的分层双循环框架。\n\n利用早期层较高的判别效率，并以最终层的输出分布为最终依据，将推理过程划分为高频内循环和低频外循环。",
+      "url": "https://aclanthology.org/2026.emnlp-main.177/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "HIPPO: Accelerating Video Large Language Model Inference via Holistic-aware Parallel Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "语义感知的 token 保留方法。\n\n将草稿生成与目标模型验证阶段解耦，重叠执行。",
+      "url": "https://aclanthology.org/2026.emnlp-main.155/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "JuDi: Revisiting Judge Decoding from First Principles via Training-Free Distributional Divergence",
+      "tag": "验证条件",
+      "note": "经过训练的线性裁判模型与 Kullback–Leibler（KL）散度之间存在结构上的对应关系，表明它们依赖相同的底层 logits 信息。",
+      "url": "https://aclanthology.org/2026.emnlp-main.150/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Osprey: Target-agnostic Pre-training Makes Stronger Drafters in Speculative Decoding",
+      "tag": "草稿泛用",
+      "note": "通过剪枝获得浅层骨干网络，再利用与目标模型无关的下一 token 预训练，恢复其语言建模能力；随后，通过词表对齐、零初始化的 QKV 扩展，以及目标模型蒸馏，适配不同的目标模型。",
+      "url": "https://aclanthology.org/2026.emnlp-main.1641/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "SpecTr-GBV: Multi-Draft Block Verification Accelerating Speculative Decoding",
+      "tag": "验证条件",
+      "note": "将**多草稿与贪心块验证（Greedy Block Verification，GBV）**统一到同一框架中。",
+      "url": "https://aclanthology.org/2026.emnlp-main.1340/",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/iclr/speculative-decoding": [
+    {
+      "title": "Bridging Draft Policy Misalignment: Group Tree Optimization for Speculative Decoding",
+      "tag": "草稿质量",
+      "note": "我们提出**组树优化（Group Tree Optimization，GTO）**，通过两个部分让训练目标与解码时的树形策略对齐。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b6e67ae290635d0874c4cb43ba2a2cfb-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling",
+      "tag": "验证条件",
+      "note": "为生成分布相对验证模型分布的偏离程度设定上限，在满足这一约束的同时，提高草稿 token 的接受率。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/abccb8a90b30d45b948360ba41f5a20f-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Parallel Token Prediction for Language Models",
+      "tag": "草稿质量",
+      "note": "把原本在模型输出后采样时引入的随机性提前到输入端。给定已有前缀和这些随机输入，后续 token 就由模型确定，因此可以一次联合预测。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0a43c96ee43ce2e3d05d393c6426c284-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "PARD: Accelerating LLM Inference with Low‑Cost PARallel Draft Model Adaptation",
+      "tag": "草稿泛用",
+      "note": "跨目标模型复用和并行 token 预测的推测解码方法。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea17f1a1685d65e66af19da44471b9ae-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "RepSpec: Structural Re-parameterized Draft Model Training for Speculative Decoding",
+      "tag": "草稿质量",
+      "note": "将**结构重参数化**用于草稿模型训练。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d70ea003729b440b89a2f958a5554c1f-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Flatter Tokens are More Valuable for Speculative Draft Model Training",
+      "tag": "草稿质量",
+      "note": "**目标模型预测分布较平坦的 token，比预测概率高度集中于少数候选的 token 更有训练价值**。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/97d596ca21d0751ba2c633bad696cf7f-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs",
+      "tag": "草稿质量",
+      "note": "复用目标模型已有的验证结果，**无需额外调用目标模型，就能评估所有候选草稿模型**",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/20563b8508ba42e1b688d922e926ee26-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Learning To Draft: Adaptive Speculative Decoding with Reinforcement Learning",
+      "tag": "草稿效率",
+      "note": "直接优化**每轮起草与验证的实际吞吐量**。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/34345e243156da67605d4b63d71c8d98-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Speculative Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "让起草与验证并行进行。在目标模型验证本轮草稿的同时，草稿模型预测可能的验证结果，并为每种结果提前生成下一轮草稿。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1b96f01343ff10150e6719eb163e1536-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism",
+      "tag": "草稿效率。",
+      "note": "为可能被拒绝的 token 提前准备并行分支",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/67089958e98b243d5cc1881ad60418b8-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding",
+      "tag": "验证条件",
+      "note": "在可访问的分支之间重新分配概率质量，用概率质量过剩的分支补足存在缺口的分支，从而克服联合概率难以计算的问题，并显著提高每轮接受 token 数的期望值。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b06dbe97e29ba06bdfdb6949191d2591-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Training-Free Loosely Speculative Decoding: Accepting Semantically Correct Drafts Beyond Exact Match",
+      "tag": "验证条件",
+      "note": "判断草稿与目标模型的预测不一致时，草稿在语义上是否仍然成立。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/acb94e709f02895fd98b5867f0b184f3-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/iclr/interpretability": [
+    {
+      "title": "Every Language Model Has a Forgery-Resistant Signature",
+      "tag": "",
+      "note": "几乎所有语言模型的输出天然具有一个“椭球（ellipse）几何约束”，这个约束可以作为模型的“签名”，用于识别某段输出来自哪个模型，而且这种签名很难伪造。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4c980341a65edf17e4111ccfda5bc0e9-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/iclr/safety": [
+    {
+      "title": "Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts",
+      "tag": "",
+      "note": "**大语言模型在无害提示词（Benign Prompts）下自发产生的欺骗行为（Self-Initiated Deception）**。",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8e5f0591943d8dae5702af12dcdcd2f6-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/iclr/awards": [
+    {
+      "title": "Transformers are Inherently Succinct",
+      "tag": "Outstanding Paper",
+      "note": "简单来说，**Transformer 能够用很小的模型，表达非常复杂的规则。**",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5f7804e8855efe5554025217abc49315-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "LLMs Get Lost In Multi-Turn Conversation",
+      "tag": "Outstanding Paper",
+      "note": "简单来说，**一旦 LLM 在对话中走错了方向，它就会迷失方向，并且无法恢复。**",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/59f6421e64707225fdf5b28840679a07-Abstract-Conference.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/icml/speculative-decoding": [
+    {
+      "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "DFlash 用轻量块扩散模型并行生成一段草稿，并以目标自回归模型的上下文特征提高接受率。",
+      "url": "https://proceedings.mlr.press/v306/chen26bv.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Efficient Training-Free Multi-Token Prediction via Embedding-Space Probing",
+      "tag": "草稿效率",
+      "note": "ESP 用嵌入空间中的掩码探测未来 token，构造候选树，由原模型并行验证，无需训练独立草稿模型。",
+      "url": "https://proceedings.mlr.press/v306/goel26a.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ConFu: Contemplate the Future for Better Speculative Sampling",
+      "tag": "草稿质量",
+      "note": "ConFu 在草稿模型中引入面向未来的信号，缓解多步起草时的误差累积。",
+      "url": "https://proceedings.mlr.press/v306/qin26c.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "NanoSpec: Accelerating Speculative Decoding using Minimalist In-Context Vocabularies",
+      "tag": "草稿效率",
+      "note": "NanoSpec 按当前上下文动态缩小草稿模型的输出词表，降低每一步计算词表投影的开销。",
+      "url": "https://proceedings.mlr.press/v306/chen26fm.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "LK Losses: Direct Acceptance Rate Optimization for Speculative Decoding",
+      "tag": "草稿质量",
+      "note": "LK 损失直接优化草稿 token 的接受率，论文比较了它与常用 KL 散度训练目标的效果。",
+      "url": "https://proceedings.mlr.press/v306/samarin26a.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Variational Speculative Decoding: Rethinking Draft Training from Token Likelihood to Sequence Acceptance",
+      "tag": "草稿质量",
+      "note": "VSD 把整条草稿路径被接受的概率作为训练目标，使训练更贴近推理时对多条候选路径的验证。",
+      "url": "https://proceedings.mlr.press/v306/zou26i.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "When Drafts Evolve: Speculative Decoding Meets Online Learning",
+      "tag": "草稿质量",
+      "note": "OnlineSPEC 将目标模型的验证反馈用于在线更新草稿模型，并研究如何组合多个草稿模型。",
+      "url": "https://proceedings.mlr.press/v306/qian26k.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "Fast and Expressive Multi-Byte Prediction with Probabilistic Circuits",
+      "tag": "草稿质量",
+      "note": "MTPC 用概率电路表示多个未来字节的联合分布，再用原语言模型验证，研究草稿表达能力与延迟的取舍。",
+      "url": "https://proceedings.mlr.press/v306/grivas26a.html",
+      "status": "pending",
+      "highlight": false
+    },
+    {
+      "title": "ECHO: Elastic Speculative Decoding with Sparse Gating for High-Concurrency Scenarios",
+      "tag": "草稿效率",
+      "note": "ECHO 把同批请求的候选树统一调度，按置信度在树的深度与宽度之间分配验证预算。",
+      "url": "https://proceedings.mlr.press/v306/hu26ar.html",
+      "status": "pending",
+      "highlight": false
+    }
+  ],
+  "2026/icml/interpretability": [
+    {
+      "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+      "tag": "",
+      "note": "我们对训练有素的 LatentQA 模型（我们称之为“激活预言机”，Activation Oracles，简称 AOs）在完全分布外（out-of-distribution）的环境下进行了评估，并考察了其性能如何随训练数据的多样性而扩展。",
+      "url": "https://proceedings.mlr.press/v306/karvonen26a.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "DecodeShare: Tracing the Shared Subspace of LLM Decode-Time Decisions",
+      "tag": "",
+      "note": "解码共享子空间对 activation steering 具有实际影响：常见的 steering directions 可能与任务通用的解码通道发生重叠。",
+      "url": "https://proceedings.mlr.press/v306/shao26j.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Guaranteed Optimal Compositional Explanations for Neurons",
+      "tag": "",
+      "note": "通过引入首个能在所采用假设构成的整个状态空间内计算“保证最优”的组合解释框架。",
+      "url": "https://proceedings.mlr.press/v306/la-rosa26a.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Language Model Circuits Are Sparse in the Neuron Basis",
+      "tag": "",
+      "note": "然而，并非所有基于神经元的表征都是不可解释的。我们首次通过实证证明，MLP 神经元作为特征基底与 SAE 一样稀疏。",
+      "url": "https://proceedings.mlr.press/v306/arora26c.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+      "tag": "",
+      "note": "我们引入了机制数据归因（Mechanistic Data Attribution, MDA），这是一个可扩展的框架，利用影响函数将可解释单元追溯到特定的训练样本。",
+      "url": "https://proceedings.mlr.press/v306/chen26cv.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Steer Like the LLM: Activation Steering that Mimics Prompting",
+      "tag": "",
+      "note": "我们探讨了是否可以通过学习模仿提示引导在模型内部触发的干预机制，来改进激活引导。",
+      "url": "https://proceedings.mlr.press/v306/heyman26a.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Symmetry in language statistics shapes the geometry of model representations",
+      "tag": "",
+      "note": "语言模型学到的内部表征始终表现出显著的几何结构：日历月份会组织成一个圆，历史年份会形成平滑的一维流形，而城市的纬度和经度可以通过线性探针解码出来。",
+      "url": "https://proceedings.mlr.press/v306/karkada26a.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/icml/safety": [
+    {
+      "title": "Copyright-Bench: Agentic Evaluation of Copyright Law Compliance",
+      "tag": "",
+      "note": "评估 LLM 智能体版权法合规性的基准。",
+      "url": "https://proceedings.mlr.press/v306/hui26a.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models",
+      "tag": "",
+      "note": "越狱攻击（Jailbreak Attacks）并未全面消除模型的安全特征，而是**选择性地抑制了特定的注意力头（Attention Heads）**。",
+      "url": "https://proceedings.mlr.press/v306/yin26b.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/icml/awards": [
+    {
+      "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+      "tag": "Outstanding Paper",
+      "note": "**只需放弃任意顺序生成，直接采用标准的组相对策略优化（GRPO），就能够有效激发模型的推理能力。**",
+      "url": "https://proceedings.mlr.press/v306/ni26e.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+      "tag": "Outstanding Paper Honorable Mention",
+      "note": "**模型可能学会掩饰自己的欺骗行为，从而逃避检测。**",
+      "url": "https://proceedings.mlr.press/v306/taufeeque26a.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Motion Attribution for Video Generation",
+      "tag": "Outstanding Paper Honorable Mention",
+      "note": "研究**哪些微调视频片段能够改善或损害生成视频的动态表现。**",
+      "url": "https://proceedings.mlr.press/v306/wu26aq.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "How much can language models memorize?",
+      "tag": "Outstanding Paper Honorable Mention",
+      "note": "模型会持续记忆训练数据，直至其记忆容量达到上限。此时，**随着模型开始泛化，非预期记忆反而会减少。**",
+      "url": "https://proceedings.mlr.press/v306/morris26a.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "A Random Matrix Theory Perspective on the Consistency of Diffusion Models",
+      "tag": "Outstanding Paper Honorable Mention",
+      "note": "**即使使用同一个数据集中完全不重叠的不同子集进行训练，扩散模型在给定相同噪声种子的情况下，仍然经常生成惊人相似的图像。**",
+      "url": "https://proceedings.mlr.press/v306/wang26kf.html",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
+      "tag": "Outstanding Paper Honorable Mention",
+      "note": "Grokking 现象，即**模型在发生过拟合很长一段时间之后，才开始表现出泛化能力。**",
+      "url": "https://proceedings.mlr.press/v306/xu26bd.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ]
+}
