@@ -356,6 +356,22 @@
       "highlight": false
     }
   ],
+  "2026/emnlp/awards": [
+    {
+      "title": "DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering",
+      "note": "**即使通过提示词要求大语言模型模仿特定人类社区的回答规范，它们的回答依然缺乏修辞策略上的多样性。**\n\n大语言模型还系统性地倾向于追求回答的广泛性，甚至会回应那些人类回答者选择不予回应的问题解读。",
+      "url": "https://aclanthology.org/2026.emnlp-main.140/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Don’t Read Everything: A Curvature-Conditioned Query for Linear Attention",
+      "note": "借鉴了 Softmax 的一种特定几何性质，构建了一种计算成本低廉的查询向量收缩机制，在读取记忆时发挥作用。",
+      "url": "https://aclanthology.org/2026.emnlp-main.1153/",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
   "2026/iclr/speculative-decoding": [
     {
       "title": "Bridging Draft Policy Misalignment: Group Tree Optimization for Speculative Decoding",
