@@ -46,9 +46,9 @@ def checked(data):
         for row in rows:
             if set(row) != {'status','note','title','tag','url','highlight'}:
                 raise ValueError('Unexpected field in '+key)
-            if row['status'] not in {'abstract','reviewed','pending'} or not row['title'].strip():
+            if row['status'] not in {'abstract','reviewed'} or not row['title'].strip():
                 raise ValueError(key)
-            if row['status']!='pending' and not row['note'].strip():
+            if not row['note'].strip():
                 raise ValueError('Empty note in '+key)
             u=urlsplit(row['url'])
             if row['url'] and (u.scheme!='https' or u.netloc not in {
@@ -86,10 +86,6 @@ def page(name, key, content, crumbs=''):
 '''
 
 
-def count(rows):
-    return sum(r['status']!='pending' for r in rows)
-
-
 def color(conf):
     return COLORS.get(conf,'#63778a')
 
@@ -106,23 +102,21 @@ def index(year, venues):
         for topic, name in TOPICS.items():
             if topic not in topics:
                 continue
-            rows=topics[topic]
-            n=count(rows)
-            desc=f'{n} 篇' if n else '清单'
+            desc=f'{len(topics[topic])} 篇'
             links.append(f'<li><a href="{year}/{conf}/{topic}/" data-topic="{topic}" '
                          f'aria-label="{conf.upper()} {year} {name} {desc}"><span>{name}</span>'
-                         f'<small class="{"catalog" if not n else ""}">{desc}</small>{icon("arrow")}</a></li>')
+                         f'<small>{desc}</small>{icon("arrow")}</a></li>')
         chapters.append(f'<section class="branch" style="--c:{color(conf)}"><h3>{conference(conf)}</h3>'
                         f'<ul>{"".join(links)}</ul></section>')
     for topic,name in TOPICS.items():
-        counts=[count(topics.get(topic,[])) for topics in venues.values()]
-        if sum(counts):
+        counts=[len(topics[topic]) for topics in venues.values() if topic in topics]
+        if counts:
             annual.append(f'<a class="annual" data-topic="{topic}" href="{year}/{topic}/">'
                           f'{icon(topic)}<span><strong>{name}</strong>'
-                          f'<small>{sum(n>0 for n in counts)} 个会议 · {sum(counts)} 篇笔记</small></span>{icon("arrow")}</a>')
+                          f'<small>{len(counts)} 个会议 · {sum(counts)} 篇笔记</small></span>{icon("arrow")}</a>')
     return f'''<section class="year" id="y{year}" aria-labelledby="year-{year}">
 <div class="panel">
-<div class="heading"><h2>会议论文笔记</h2><span>{len(venues)} 个会议 · {sum(count(r) for t in venues.values() for r in t.values())} 篇笔记</span></div>
+<div class="heading"><h2>会议论文笔记</h2><span>{len(venues)} 个会议 · {sum(len(r) for t in venues.values() for r in t.values())} 篇笔记</span></div>
 <h1 class="root" id="year-{year}">{year}</h1>
 <div class="tree" style="--n:{len(venues)}">{"".join(chapters)}</div>
 </div>
@@ -154,43 +148,31 @@ def entry(row, pos, venue, aggregate):
         tags.append('<span class="tag">'+ESC(row['tag'])+'</span>')
     if row['status']=='abstract':
         tags.append('<span class="status">据摘要整理</span>')
-    if row['status']=='pending' and row['note']:
-        tags.append('<span class="status">清单概括 · 待整理</span>')
     meta='<div class="meta">'+''.join(tags)+'</div>' if tags else ''
     return (f'<article id="{ident}" class="{"marked" if row["highlight"] else ""}">'
             f'<a class="number" href="#{ident}" aria-label="第 {pos} 篇的固定链接">{pos:02}</a>'
             f'<div><h2 lang="en">{title}</h2>{meta}{richtext(row["note"])}</div></article>')
 
 
-def notebook(key, groups, has_pdf, overview=False, catalogs=()):
+def notebook(key, groups, has_pdf, overview=False):
     year,topic=key.split('/')[0],key.split('/')[-1]
     title=TOPICS[topic]
     source='年度专题汇总' if overview else next(iter(groups)).upper()
     root='../../' if overview else '../../../'
     crumbs=f'<span>/</span><a href="{root}#y{year}">{year}</a><span>/</span><span>{source}</span>'
-    n=sum(count(r) for r in groups.values())
-    pending=sum(map(len,groups.values()))-n
-    total=(f'{n} 篇笔记' if n else '') + (' · ' if n and pending else '') + (f'论文清单 {pending} 篇' if pending else '')
-    extra=''
-    if catalogs:
-        links=''.join(f'<a href="../{v}/{topic}/">{v.upper()} 论文清单{icon("arrow")}</a>' for v in catalogs)
-        extra=f'<div class="also">尚无笔记{links}</div>'
     pdf=(f'<a class="open-pdf" href="notes.pdf" target="_blank" rel="noopener">{icon("pdf")}笔记 PDF{icon("external")}</a>'
          if has_pdf else '')
     items=[]
     for venue,rows in groups.items():
         for row in rows:
             items.append(entry(row,len(items)+1,venue,overview))
-    subtitle='论文清单' if not n else '论文笔记'
-    note=' · 暂无笔记' if not n else ''
     content=f'''<section class="panel notes">
-<div class="note-heading"><div><h1>{title}</h1><div class="details">{total}{note}</div></div>{pdf}</div>
+<div class="note-heading"><div><h1>{title}</h1><div class="details">{len(items)} 篇笔记</div></div>{pdf}</div>
 <div class="tools"><label class="search">{icon("search")}<input type="search" aria-label="检索当前专题" placeholder="搜索题名、标签或笔记"></label>
 <span role="status" aria-live="polite" id="matches"></span></div>
 <div class="entries">{"".join(items)}</div>
-{extra}
 </section>'''
-    return page(f'{title} · {source} {year} {subtitle}',key,content,crumbs)
+    return page(f'{title} · {source} {year} 论文笔记',key,content,crumbs)
 
 
 def render(data,pdfs):
@@ -205,12 +187,10 @@ def render(data,pdfs):
                 key=f'{year}/{venue}/{topic}'
                 pages[key+'/index.html']=notebook(key,{venue:rows},key in pdfs)
         for topic in TOPICS:
-            groups={v:[r for r in t[topic] if r['status']!='pending']
-                    for v,t in venues.items() if topic in t and count(t[topic])}
+            groups={v:t[topic] for v,t in venues.items() if topic in t}
             if groups:
                 key=f'{year}/{topic}'
-                catalogs=[v for v,t in venues.items() if topic in t and not count(t[topic])]
-                pages[key+'/index.html']=notebook(key,groups,False,True,catalogs)
+                pages[key+'/index.html']=notebook(key,groups,False,True)
     pages['index.html']=page('survey','', ''.join(index(y,years[y]) for y in sorted(years,reverse=True)))
     return pages
 
@@ -269,7 +249,7 @@ def main():
             dest.write_bytes(content)
     for filename,text in pages.items():
         LinkCheck(filename).feed(text)
-    print(f'{len(data)} conference topics, {sum(map(count,data.values()))} notes, '
+    print(f'{len(data)} conference topics, {sum(map(len,data.values()))} notes, '
           f'{len(pages)} HTML pages, {len(pdfs)} notebooks')
 
 

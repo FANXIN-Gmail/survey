@@ -7,7 +7,7 @@
 - [AAAI 2026 · 推测解码](https://fanxin-gmail.github.io/survey/2026/aaai/speculative-decoding/)
 - [2026 年 · 推测解码汇总](https://fanxin-gmail.github.io/survey/2026/speculative-decoding/)
 
-单会页面区分已整理笔记、根据摘要补写的笔记和论文清单。年度页汇总已收录的笔记，待整理的清单不计入笔记数量。
+网站只展示已整理的论文笔记。根据摘要补写的已归档笔记保留“据摘要整理”标记。待整理清单和筛选概括仅保存在本地。
 
 ## 维护与发布
 
@@ -17,7 +17,9 @@ GitHub Pages 从 `main` 分支的 `/docs` 目录发布。网页是静态 HTML，
 
 ### 在本地论文归档中更新
 
-归档按 `<会议> <年份>/<专题>/README.md` 排列，网站仓库与会议目录同级。在专题清单中维护笔记和本会 PDF，然后在本仓库运行以下命令。导入需要 Python 3.10+、pypdf 和 Poppler 的 pdftotext。ACL 2026 推测解码的旧笔记直接从专题 PDF 提取。
+归档按 `<会议> <年份>/<专题>/README.md` 排列，网站仓库与会议目录同级。同步时按题名将笔记与同一专题 `Reviewed Papers/` 中的原文逐一匹配。只有匹配成功的笔记才会进入公开数据、会议页和年度汇总。没有已整理笔记的专题不生成页面或导航入口。
+
+在专题清单中维护笔记和本会 PDF，然后在本仓库运行以下命令。导入需要 Python 3.10+、pypdf 和 Poppler 的 pdftotext。ACL 2026 推测解码的旧笔记直接从专题 PDF 提取。
 
 ```sh
 python3 scripts/build.py --sync

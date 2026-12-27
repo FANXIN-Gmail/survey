@@ -3,6 +3,7 @@
 from pathlib import Path
 import re
 import subprocess
+import unicodedata
 
 
 TOPICS = {
@@ -30,9 +31,9 @@ def _plain(text):
     return LINK.sub(r"\1", SPAN.sub("", text)).replace("**", "").strip()
 
 
-def _tables(text):
-    """Return title to proceedings mappings plus explicitly indexed reading lists."""
-    urls, pending = {}, []
+def _paper_urls(text):
+    """Tables supply official links only. Screening summaries stay local."""
+    urls = {}
     for line in text.splitlines():
         if not line.startswith("|"):
             continue
@@ -40,18 +41,15 @@ def _tables(text):
         if not link:
             continue
         url = link.group()
-        cells = [s.strip() for s in line.strip("| ").split("|")]
-        title = _plain(cells[0].split(" · [本地 PDF]")[0])
+        first = line.strip("| ").split("|", 1)[0]
+        title = _plain(first.split(" · [本地 PDF]")[0])
         urls[title] = url
-        if len(cells) == 4 and cells[0].startswith("[") and "proceedings.mlr.press" in cells[0]:
-            # ICML speculative decoding has a tag and a screening rationale.
-            pending.append(_record(title, _plain(cells[1]), cells[3], url, "pending"))
-    return urls, pending
+    return urls
 
 
 def _readme(path):
     text = path.read_text(encoding="utf-8")
-    urls, pending = _tables(text)
+    urls = _paper_urls(text)
     section = re.search(r"^## 论文笔记[^\n]*\n(.*?)(?=^## |\Z)", text, re.M | re.S)
     notes = []
     if section:
@@ -69,8 +67,7 @@ def _readme(path):
             note = "\n".join(lines).strip()
             status = "abstract" if title.startswith("AdaPLD:") and "官方摘要补写" in text else "reviewed"
             notes.append(_record(title, tag, note, url, status, bool(RED.search(block))))
-    reviewed = {row["title"] for row in notes}
-    return notes + [row for row in pending if row["title"] not in reviewed]
+    return notes
 
 
 def _acl_pdf(folder):
@@ -103,8 +100,15 @@ def _acl_pdf(folder):
     return notes
 
 
+def _title_key(title):
+    # Older filenames omit the colon or replace it with a spaced dash.
+    text = unicodedata.normalize("NFKC", title).casefold().replace("‐", "-")
+    return " ".join(text.replace(":", " ").replace(" - ", " ").split())
+
+
 def collect(root: Path) -> dict:
-    """Return year/conference/topic keys with ordered notes and pending entries."""
+    """Publish notes only for papers archived in the same topic's Reviewed Papers."""
+    root = root.resolve()
     result = {}
     for venue in sorted(root.iterdir()):
         match = re.fullmatch(r"([A-Za-z0-9-]+) (\d{4})", venue.name)
@@ -113,6 +117,13 @@ def collect(root: Path) -> dict:
         conference, year = match.groups()
         for name, slug in TOPICS.items():
             folder = venue / name
+            archive = folder / "Reviewed Papers"
+            if not archive.is_dir() or archive.resolve() != archive:
+                continue
+            reviewed = {_title_key(p.stem) for p in archive.glob("*.pdf")
+                        if p.is_file() and not p.is_symlink()}
+            if not reviewed:
+                continue
             readme = folder / "README.md"
             if readme.is_file():
                 rows = _readme(readme)
@@ -120,10 +131,11 @@ def collect(root: Path) -> dict:
                 rows = _acl_pdf(folder)
             else:
                 continue
+            rows = [row for row in rows if _title_key(row["title"]) in reviewed]
             seen = set()
             for row in rows:
-                title = row["title"]
-                if not title or title in seen or (not row["note"] and row["status"] != "pending"):
+                title = _title_key(row["title"])
+                if not title or title in seen or not row["note"]:
                     raise ValueError(f"Duplicate or incomplete note in {folder}: {title}")
                 seen.add(title)
             if rows:

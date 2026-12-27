@@ -53,7 +53,6 @@ i {display:inline-block; width:7px; height:7px; background:var(--c); border-radi
 .branch a,.annual strong {font:var(--topic)}
 .branch a {display:flex; align-items:center; gap:7px; border-radius:6px; padding:11px 7px 11px 9px; min-height:45px; transition:background .15s}
 .branch small {margin-left:auto; white-space:nowrap}
-.branch .catalog {border-radius:4px; background:#f2f5f8; padding:1px 5px}
 .arrow {color:#8291a1; transition:transform .15s}
 .branch a:hover,.branch a:focus-visible,.branch a.related,.annual:hover,.annual:focus-visible,.annual.related {background:#f1f5f9}
 .branch a:hover,.annual:hover {color:var(--orange)}
@@ -79,9 +78,6 @@ article:target {background:#fffbf4; box-shadow:0 0 0 8px #fffbf4}
 article .number {font-size:13px; font-variant-numeric:tabular-nums; color:var(--muted); padding-top:2px; align-self:start}
 article h2 {font:var(--paper-title); overflow-wrap:anywhere}
 article h2 .tail {white-space:nowrap}
-.also {margin:10px 0; font-size:13px; color:var(--muted)}
-.also a {color:#226c9f; margin-left:12px}
-.also a:hover {text-decoration:underline}
 article h2 .icon {color:#748190; vertical-align:baseline; margin:0 0 -1px 6px}
 article p {font:var(--note); margin-top:10px; color:#374b5d; overflow-wrap:anywhere}
 .meta {font:var(--label); margin-top:10px; flex-wrap:wrap; gap:8px 14px; color:#53677b}
