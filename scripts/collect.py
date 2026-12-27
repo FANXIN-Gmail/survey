@@ -134,6 +134,8 @@ def collect(root: Path) -> dict:
             rows = [row for row in rows if _title_key(row["title"]) in reviewed]
             seen = set()
             for row in rows:
+                if slug != "speculative-decoding":
+                    row.pop("tag", None)
                 title = _title_key(row["title"])
                 if not title or title in seen or not row["note"]:
                     raise ValueError(f"Duplicate or incomplete note in {folder}: {title}")

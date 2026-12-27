@@ -79,7 +79,7 @@ def _verify(content, heading, rows):
         elif i == 1:
             raise ValueError("wrong conference or notebook heading")
         pages.append(text)
-    expected = "".join(r["title"] + ("标签" + r["tag"] if r["tag"] else "") + r["note"]
+    expected = "".join(r["title"] + ("标签" + r["tag"] if r.get("tag") else "") + r["note"]
                        for r in entries)
     if not entries or _normalize("".join(pages)) != _normalize(expected):
         raise ValueError("notebook titles, tags or notes differ from the archive")

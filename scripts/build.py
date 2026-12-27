@@ -43,8 +43,11 @@ def checked(data):
             raise ValueError(key)
         if not rows or len({r['title'] for r in rows}) != len(rows):
             raise ValueError('Missing or duplicate title in ' + key)
+        fields={'status','note','title','url','highlight'}
+        if key.endswith('/speculative-decoding'):
+            fields.add('tag')
         for row in rows:
-            if set(row) != {'status','note','title','tag','url','highlight'}:
+            if set(row) != fields:
                 raise ValueError('Unexpected field in '+key)
             if row['status'] not in {'abstract','reviewed'} or not row['title'].strip():
                 raise ValueError(key)
@@ -144,7 +147,7 @@ def entry(row, pos, venue, aggregate):
     tags=[]
     if aggregate:
         tags.append(f'<span class="origin" style="--c:{color(venue)}"><i></i>{venue.upper()}</span>')
-    if row['tag']:
+    if row.get('tag'):
         tags.append('<span class="tag">'+ESC(row['tag'])+'</span>')
     if row['status']=='abstract':
         tags.append('<span class="status">据摘要整理</span>')
@@ -166,9 +169,10 @@ def notebook(key, groups, has_pdf, overview=False):
     for venue,rows in groups.items():
         for row in rows:
             items.append(entry(row,len(items)+1,venue,overview))
+    placeholder='搜索题名、标签或笔记' if topic=='speculative-decoding' else '搜索题名或笔记'
     content=f'''<section class="panel notes">
 <div class="note-heading"><div><h1>{title}</h1><div class="details">{len(items)} 篇笔记</div></div>{pdf}</div>
-<div class="tools"><label class="search">{icon("search")}<input type="search" aria-label="检索当前专题" placeholder="搜索题名、标签或笔记"></label>
+<div class="tools"><label class="search">{icon("search")}<input type="search" aria-label="检索当前专题" placeholder="{placeholder}"></label>
 <span role="status" aria-live="polite" id="matches"></span></div>
 <div class="entries">{"".join(items)}</div>
 </section>'''

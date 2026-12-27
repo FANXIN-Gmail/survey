@@ -52,7 +52,6 @@
   "2026/aaai/interpretability": [
     {
       "title": "Decoupling Knowledge and Reasoning in LLMs: An Exploration Using Cognitive Dual-System Theory",
-      "tag": "",
       "note": "知识主要存在于网络的较低层，而推理主要发生在较高层。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40723",
       "status": "reviewed",
@@ -60,7 +59,6 @@
     },
     {
       "title": "Guess or Recall? Training CNNs to Classify and Localize Memorization in LLMs",
-      "tag": "",
       "note": "分析现有分类体系中描述的不同记忆形式。\n\n第一类是模型利用语言建模能力“猜出”的记忆样本；\n\n第二类是由于训练集中高度重复而被“回忆出”的记忆样本；\n\n第三类是非记忆样本。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40304",
       "status": "reviewed",
@@ -70,7 +68,6 @@
   "2026/aaai/safety": [
     {
       "title": "Bridging the Copyright Gap: Do Large Vision-Language Models Recognize and Respect Copyrighted Content?",
-      "tag": "",
       "note": "即使是当前最先进的闭源 LVLM，在识别和尊重受版权保护的内容方面仍然存在显著不足，**即使输入中明确包含版权声明也是如此。**",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40910",
       "status": "reviewed",
@@ -78,7 +75,6 @@
     },
     {
       "title": "Safety Alignment of Large Language Models via Contrasting Safe and Harmful Distributions",
-      "tag": "",
       "note": "基于优化的框架，用于生成两个方向相反的软系统提示（Soft System Prompts），以实现基于提示词的对比解码。\n\n- **安全保护提示（Safeguarding Prompt，SP）**：旨在促使模型生成更加安全的输出。\n- **对抗提示（Adversarial Prompt，AP）**：旨在激发模型潜在的有害生成倾向。\n\n两者形成强烈的对比，从而实现模型的安全对齐。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40785",
       "status": "reviewed",
@@ -88,7 +84,6 @@
   "2026/aaai/awards": [
     {
       "title": "Model Change for Description Logic Concepts",
-      "tag": "Outstanding Paper",
       "note": "**当 AI 获得新知识时，怎样修正原有的认知，同时尽可能保留原来正确的知识？**\n\n**先删除错误知识，再加入正确知识，并不一定能得到合理的新定义。**",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39008",
       "status": "reviewed",
@@ -96,7 +91,6 @@
     },
     {
       "title": "LLM2CLIP: Powerful Language Model Unlocks Richer Cross-Modality Representation",
-      "tag": "Outstanding Paper",
       "note": "用经过改造的 LLM 替换 CLIP 的文本编码器，再通过轻量级适配器与原有的视觉编码器对齐。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/37427",
       "status": "reviewed",
@@ -212,7 +206,6 @@
   "2026/acl/interpretability": [
     {
       "title": "Different types of syntactic agreement recruit the same units within large language models",
-      "tag": "",
       "note": "至关重要的一点是，不同类型的句法一致性（syntactic agreement，例如主谓一致、先行词与代词一致、限定词与名词一致）会调用重叠的单元集合，这表明“一致性”在 LLM 的表示空间中构成了一个具有实际意义的功能类别。",
       "url": "https://aclanthology.org/2026.acl-long.7/",
       "status": "reviewed",
@@ -220,9 +213,31 @@
     },
     {
       "title": "Rhetorical Questions in LLM Representations: A Linear Probing Study",
-      "tag": "",
       "note": "“能被线性探针准确分类”并不意味着模型用同一个统一特征来表示这一概念。修辞疑问在 LLM 中更可能是由多个、依赖语境的表征方向共同编码的。",
       "url": "https://aclanthology.org/2026.acl-long.5/",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
+  "2026/acl/awards": [
+    {
+      "title": "The Imperfective Paradox in Large Language Models",
+      "note": "当前这些开放权重大语言模型更像是预测故事发展走向的叙事引擎，而非严格遵循逻辑的推理器。",
+      "url": "https://aclanthology.org/2026.acl-long.689/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Memory efficiency and resource-rational encoding in sentence processing",
+      "note": "显式地限制工作记忆，可以提高模型与人类实际阅读时间的吻合程度。",
+      "url": "https://aclanthology.org/2026.acl-long.1550/",
+      "status": "reviewed",
+      "highlight": false
+    },
+    {
+      "title": "Characterizing the Expressivity of Local Attention in Transformers",
+      "note": "全局注意力和局部注意力在表达能力上具有互补性。",
+      "url": "https://aclanthology.org/2026.acl-long.1739/",
       "status": "reviewed",
       "highlight": false
     }
@@ -442,7 +457,6 @@
   "2026/iclr/interpretability": [
     {
       "title": "Every Language Model Has a Forgery-Resistant Signature",
-      "tag": "",
       "note": "几乎所有语言模型的输出天然具有一个“椭球（ellipse）几何约束”，这个约束可以作为模型的“签名”，用于识别某段输出来自哪个模型，而且这种签名很难伪造。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4c980341a65edf17e4111ccfda5bc0e9-Abstract-Conference.html",
       "status": "reviewed",
@@ -452,7 +466,6 @@
   "2026/iclr/safety": [
     {
       "title": "Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts",
-      "tag": "",
       "note": "**大语言模型在无害提示词（Benign Prompts）下自发产生的欺骗行为（Self-Initiated Deception）**。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8e5f0591943d8dae5702af12dcdcd2f6-Abstract-Conference.html",
       "status": "reviewed",
@@ -462,7 +475,6 @@
   "2026/iclr/awards": [
     {
       "title": "Transformers are Inherently Succinct",
-      "tag": "Outstanding Paper",
       "note": "简单来说，**Transformer 能够用很小的模型，表达非常复杂的规则。**",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5f7804e8855efe5554025217abc49315-Abstract-Conference.html",
       "status": "reviewed",
@@ -470,7 +482,6 @@
     },
     {
       "title": "LLMs Get Lost In Multi-Turn Conversation",
-      "tag": "Outstanding Paper",
       "note": "简单来说，**一旦 LLM 在对话中走错了方向，它就会迷失方向，并且无法恢复。**",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/59f6421e64707225fdf5b28840679a07-Abstract-Conference.html",
       "status": "reviewed",
@@ -480,7 +491,6 @@
   "2026/icml/interpretability": [
     {
       "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
-      "tag": "",
       "note": "我们对训练有素的 LatentQA 模型（我们称之为“激活预言机”，Activation Oracles，简称 AOs）在完全分布外（out-of-distribution）的环境下进行了评估，并考察了其性能如何随训练数据的多样性而扩展。",
       "url": "https://proceedings.mlr.press/v306/karvonen26a.html",
       "status": "reviewed",
@@ -488,7 +498,6 @@
     },
     {
       "title": "DecodeShare: Tracing the Shared Subspace of LLM Decode-Time Decisions",
-      "tag": "",
       "note": "解码共享子空间对 activation steering 具有实际影响：常见的 steering directions 可能与任务通用的解码通道发生重叠。",
       "url": "https://proceedings.mlr.press/v306/shao26j.html",
       "status": "reviewed",
@@ -496,7 +505,6 @@
     },
     {
       "title": "Guaranteed Optimal Compositional Explanations for Neurons",
-      "tag": "",
       "note": "通过引入首个能在所采用假设构成的整个状态空间内计算“保证最优”的组合解释框架。",
       "url": "https://proceedings.mlr.press/v306/la-rosa26a.html",
       "status": "reviewed",
@@ -504,7 +512,6 @@
     },
     {
       "title": "Language Model Circuits Are Sparse in the Neuron Basis",
-      "tag": "",
       "note": "然而，并非所有基于神经元的表征都是不可解释的。我们首次通过实证证明，MLP 神经元作为特征基底与 SAE 一样稀疏。",
       "url": "https://proceedings.mlr.press/v306/arora26c.html",
       "status": "reviewed",
@@ -512,7 +519,6 @@
     },
     {
       "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
-      "tag": "",
       "note": "我们引入了机制数据归因（Mechanistic Data Attribution, MDA），这是一个可扩展的框架，利用影响函数将可解释单元追溯到特定的训练样本。",
       "url": "https://proceedings.mlr.press/v306/chen26cv.html",
       "status": "reviewed",
@@ -520,7 +526,6 @@
     },
     {
       "title": "Steer Like the LLM: Activation Steering that Mimics Prompting",
-      "tag": "",
       "note": "我们探讨了是否可以通过学习模仿提示引导在模型内部触发的干预机制，来改进激活引导。",
       "url": "https://proceedings.mlr.press/v306/heyman26a.html",
       "status": "reviewed",
@@ -528,7 +533,6 @@
     },
     {
       "title": "Symmetry in language statistics shapes the geometry of model representations",
-      "tag": "",
       "note": "语言模型学到的内部表征始终表现出显著的几何结构：日历月份会组织成一个圆，历史年份会形成平滑的一维流形，而城市的纬度和经度可以通过线性探针解码出来。",
       "url": "https://proceedings.mlr.press/v306/karkada26a.html",
       "status": "reviewed",
@@ -538,7 +542,6 @@
   "2026/icml/safety": [
     {
       "title": "Copyright-Bench: Agentic Evaluation of Copyright Law Compliance",
-      "tag": "",
       "note": "评估 LLM 智能体版权法合规性的基准。",
       "url": "https://proceedings.mlr.press/v306/hui26a.html",
       "status": "reviewed",
@@ -546,7 +549,6 @@
     },
     {
       "title": "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models",
-      "tag": "",
       "note": "越狱攻击（Jailbreak Attacks）并未全面消除模型的安全特征，而是**选择性地抑制了特定的注意力头（Attention Heads）**。",
       "url": "https://proceedings.mlr.press/v306/yin26b.html",
       "status": "reviewed",
@@ -556,7 +558,6 @@
   "2026/icml/awards": [
     {
       "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
-      "tag": "Outstanding Paper",
       "note": "**只需放弃任意顺序生成，直接采用标准的组相对策略优化（GRPO），就能够有效激发模型的推理能力。**",
       "url": "https://proceedings.mlr.press/v306/ni26e.html",
       "status": "reviewed",
@@ -564,7 +565,6 @@
     },
     {
       "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
-      "tag": "Outstanding Paper Honorable Mention",
       "note": "**模型可能学会掩饰自己的欺骗行为，从而逃避检测。**",
       "url": "https://proceedings.mlr.press/v306/taufeeque26a.html",
       "status": "reviewed",
@@ -572,7 +572,6 @@
     },
     {
       "title": "Motion Attribution for Video Generation",
-      "tag": "Outstanding Paper Honorable Mention",
       "note": "研究**哪些微调视频片段能够改善或损害生成视频的动态表现。**",
       "url": "https://proceedings.mlr.press/v306/wu26aq.html",
       "status": "reviewed",
@@ -580,7 +579,6 @@
     },
     {
       "title": "How much can language models memorize?",
-      "tag": "Outstanding Paper Honorable Mention",
       "note": "模型会持续记忆训练数据，直至其记忆容量达到上限。此时，**随着模型开始泛化，非预期记忆反而会减少。**",
       "url": "https://proceedings.mlr.press/v306/morris26a.html",
       "status": "reviewed",
@@ -588,7 +586,6 @@
     },
     {
       "title": "A Random Matrix Theory Perspective on the Consistency of Diffusion Models",
-      "tag": "Outstanding Paper Honorable Mention",
       "note": "**即使使用同一个数据集中完全不重叠的不同子集进行训练，扩散模型在给定相同噪声种子的情况下，仍然经常生成惊人相似的图像。**",
       "url": "https://proceedings.mlr.press/v306/wang26kf.html",
       "status": "reviewed",
@@ -596,7 +593,6 @@
     },
     {
       "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
-      "tag": "Outstanding Paper Honorable Mention",
       "note": "Grokking 现象，即**模型在发生过拟合很长一段时间之后，才开始表现出泛化能力。**",
       "url": "https://proceedings.mlr.press/v306/xu26bd.html",
       "status": "reviewed",
