@@ -33,10 +33,7 @@ def _plain(text):
 def _tables(text):
     """Return title to proceedings mappings plus explicitly indexed reading lists."""
     urls, pending = {}, []
-    group = ""
     for line in text.splitlines():
-        if line.startswith("## "):
-            group = line[3:].split(" · ")[0].strip()
         if not line.startswith("|"):
             continue
         link = PAPER.search(line)
@@ -44,10 +41,6 @@ def _tables(text):
             continue
         url = link.group()
         cells = [s.strip() for s in line.strip("| ").split("|")]
-        if cells[0].isdigit() and group in {"直接相关", "安全应用", "相邻研究"}:
-            # ACL Safety is a screening list, not a personal notebook.
-            pending.append(_record(_plain(cells[2]), group, "", url, "pending"))
-            continue
         title = _plain(cells[0].split(" · [本地 PDF]")[0])
         urls[title] = url
         if len(cells) == 4 and cells[0].startswith("[") and "proceedings.mlr.press" in cells[0]:
