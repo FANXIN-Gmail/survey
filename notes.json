@@ -504,6 +504,16 @@
       "highlight": false
     }
   ],
+  "2026/icml/speculative-decoding": [
+    {
+      "title": "DFlash: Block Diffusion for Flash Speculative Decoding",
+      "tag": "草稿效率",
+      "note": "采用轻量级块扩散模型（Block Diffusion Model）进行并行草稿生成的推测解码框架。",
+      "url": "https://proceedings.mlr.press/v306/chen26bv.html",
+      "status": "reviewed",
+      "highlight": false
+    }
+  ],
   "2026/icml/interpretability": [
     {
       "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
