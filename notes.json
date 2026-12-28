@@ -3,7 +3,7 @@
     {
       "title": "Steering Pretrained Drafters During Speculative Decoding",
       "tag": "草稿质量",
-      "note": "verifier 在验证时已经隐含了一些“接下来应该生成什么”的信息，把这些信息提取出来，用来引导 pretrained drafter 下一轮草稿生成。",
+      "note": "Verifier 在验证时已经隐含了一些“接下来应该生成什么”的信息，把这些信息提取出来，用来引导 Pretrained Drafter 下一轮草稿生成。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40255",
       "status": "reviewed",
       "highlight": false
@@ -19,7 +19,7 @@
     {
       "title": "Talon: Breaking the Synchronization Barrier in Speculative Decoding with Hybrid Model-based and Retrieve-based Drafting",
       "tag": "草稿效率",
-      "note": "**异步执行**，使草稿生成与验证能够并行推进，从而消除相互等待造成的同步瓶颈。",
+      "note": "异步执行，使草稿生成与验证能够并行推进，从而消除相互等待造成的同步瓶颈。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39266",
       "status": "reviewed",
       "highlight": false
@@ -35,7 +35,7 @@
     {
       "title": "Re-SpS: A Reinforcement Learning Approach to Speculative Sampling",
       "tag": "草稿效率",
-      "note": "**根据当前上下文实时调整草稿树的超参数，在扩大候选探索范围带来的收益与额外计算开销之间取得平衡，从而最大化生成速度。**",
+      "note": "根据当前上下文实时调整草稿树的超参数，在扩大候选探索范围带来的收益与额外计算开销之间取得平衡，从而最大化生成速度。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40625",
       "status": "reviewed",
       "highlight": true
@@ -68,14 +68,14 @@
   "2026/aaai/safety": [
     {
       "title": "Bridging the Copyright Gap: Do Large Vision-Language Models Recognize and Respect Copyrighted Content?",
-      "note": "即使是当前最先进的闭源 LVLM，在识别和尊重受版权保护的内容方面仍然存在显著不足，**即使输入中明确包含版权声明也是如此。**",
+      "note": "即使是当前最先进的闭源 LVLM，在识别和尊重受版权保护的内容方面仍然存在显著不足，即使输入中明确包含版权声明也是如此。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40910",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "Safety Alignment of Large Language Models via Contrasting Safe and Harmful Distributions",
-      "note": "基于优化的框架，用于生成两个方向相反的软系统提示（Soft System Prompts），以实现基于提示词的对比解码。\n\n- **安全保护提示（Safeguarding Prompt，SP）**：旨在促使模型生成更加安全的输出。\n- **对抗提示（Adversarial Prompt，AP）**：旨在激发模型潜在的有害生成倾向。\n\n两者形成强烈的对比，从而实现模型的安全对齐。",
+      "note": "基于优化的框架，用于生成两个方向相反的软系统提示（Soft System Prompts），以实现基于提示词的对比解码。\n\n- 安全保护提示（Safeguarding Prompt，SP）：旨在促使模型生成更加安全的输出。\n- 对抗提示（Adversarial Prompt，AP）：旨在激发模型潜在的有害生成倾向。\n\n两者形成强烈的对比，从而实现模型的安全对齐。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40785",
       "status": "reviewed",
       "highlight": false
@@ -84,7 +84,7 @@
   "2026/aaai/awards": [
     {
       "title": "Model Change for Description Logic Concepts",
-      "note": "**当 AI 获得新知识时，怎样修正原有的认知，同时尽可能保留原来正确的知识？**\n\n**先删除错误知识，再加入正确知识，并不一定能得到合理的新定义。**",
+      "note": "当 AI 获得新知识时，怎样修正原有的认知，同时尽可能保留原来正确的知识？\n\n先删除错误知识，再加入正确知识，并不一定能得到合理的新定义。",
       "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39008",
       "status": "reviewed",
       "highlight": false
@@ -101,7 +101,7 @@
     {
       "title": "Calibrated Speculative Decoding: Frequency-Guided Candidate Selection for Efficient Inference",
       "tag": "验证条件",
-      "note": "恢复被标准验证过程丢弃的有效 token。",
+      "note": "恢复被标准验证过程丢弃的有效 Token。",
       "url": "https://aclanthology.org/2026.acl-long.1369/",
       "status": "reviewed",
       "highlight": false
@@ -149,7 +149,7 @@
     {
       "title": "Jakiro: Boosting Speculative Decoding via Decoupled MoE",
       "tag": "草稿质量",
-      "note": "将解耦的混合专家模型（MoE）引入草稿模型，使不同专家能够基于不同的特征空间生成多样化的候选 token。",
+      "note": "将解耦的混合专家模型（MoE）引入草稿模型，使不同专家能够基于不同的特征空间生成多样化的候选 Token。",
       "url": "https://aclanthology.org/2026.acl-long.487/",
       "status": "reviewed",
       "highlight": false
@@ -157,7 +157,7 @@
     {
       "title": "LongSpec: Long-Context Lossless Speculative Decoding with Efficient Drafting and Verification",
       "tag": "草稿效率",
-      "note": "然而，多数先进的推测解码方法使用短文本（通常少于 4K token）训练，难以适用于长上下文场景。",
+      "note": "然而，多数先进的推测解码方法使用短文本（通常少于 4K Token）训练，难以适用于长上下文场景。",
       "url": "https://aclanthology.org/2026.acl-long.83/",
       "status": "reviewed",
       "highlight": false
@@ -181,7 +181,7 @@
     {
       "title": "SSSD: Simply-Scalable Speculative Decoding",
       "tag": "草稿效率",
-      "note": "将轻量级 n-gram 匹配与硬件感知的推测策略相结合、无需训练的方法。",
+      "note": "将轻量级 N-Gram 匹配与硬件感知的推测策略相结合、无需训练的方法。",
       "url": "https://aclanthology.org/2026.acl-long.1530/",
       "status": "reviewed",
       "highlight": false
@@ -189,7 +189,7 @@
     {
       "title": "TokenTiming: A Dynamic Alignment Method for Universal Speculative Decoding Model Pairs",
       "tag": "草稿泛化",
-      "note": "对草稿 token 序列重新编码，得到目标模型词表下的新 token 序列，再利用 DTW 建立映射，将概率分布迁移过去，以支持推测采样。",
+      "note": "对草稿 Token 序列重新编码，得到目标模型词表下的新 Token 序列，再利用 DTW 建立映射，将概率分布迁移过去，以支持推测采样。",
       "url": "https://aclanthology.org/2026.acl-long.1983/",
       "status": "reviewed",
       "highlight": false
@@ -206,7 +206,7 @@
   "2026/acl/interpretability": [
     {
       "title": "Different types of syntactic agreement recruit the same units within large language models",
-      "note": "至关重要的一点是，不同类型的句法一致性（syntactic agreement，例如主谓一致、先行词与代词一致、限定词与名词一致）会调用重叠的单元集合，这表明“一致性”在 LLM 的表示空间中构成了一个具有实际意义的功能类别。",
+      "note": "至关重要的一点是，不同类型的句法一致性（Syntactic Agreement，例如主谓一致、先行词与代词一致、限定词与名词一致）会调用重叠的单元集合，这表明“一致性”在 LLM 的表示空间中构成了一个具有实际意义的功能类别。",
       "url": "https://aclanthology.org/2026.acl-long.7/",
       "status": "reviewed",
       "highlight": false
@@ -286,7 +286,7 @@
     {
       "title": "DART: Low-Latency Parallel Drafting with Continuity-Aware Tree Pruning for Speculative Decoding",
       "tag": "草稿效率",
-      "note": "基于目标模型的隐藏状态，在单次前向传播中，并行预测多个未来掩码位置的 logits，从而在保持轻量化设计的同时，消除草稿模型中的自回归逐步生成过程。",
+      "note": "基于目标模型的隐藏状态，在单次前向传播中，并行预测多个未来掩码位置的 Logits，从而在保持轻量化设计的同时，消除草稿模型中的自回归逐步生成过程。",
       "url": "https://aclanthology.org/2026.emnlp-main.492/",
       "status": "reviewed",
       "highlight": false
@@ -326,7 +326,7 @@
     {
       "title": "HIPPO: Accelerating Video Large Language Model Inference via Holistic-aware Parallel Speculative Decoding",
       "tag": "草稿效率",
-      "note": "语义感知的 token 保留方法。\n\n将草稿生成与目标模型验证阶段解耦，重叠执行。",
+      "note": "语义感知的 Token 保留方法。\n\n将草稿生成与目标模型验证阶段解耦，重叠执行。",
       "url": "https://aclanthology.org/2026.emnlp-main.155/",
       "status": "reviewed",
       "highlight": false
@@ -334,7 +334,7 @@
     {
       "title": "JuDi: Revisiting Judge Decoding from First Principles via Training-Free Distributional Divergence",
       "tag": "验证条件",
-      "note": "经过训练的线性裁判模型与 Kullback–Leibler（KL）散度之间存在结构上的对应关系，表明它们依赖相同的底层 logits 信息。",
+      "note": "经过训练的线性裁判模型与 Kullback–Leibler（KL）散度之间存在结构上的对应关系，表明它们依赖相同的底层 Logits 信息。",
       "url": "https://aclanthology.org/2026.emnlp-main.150/",
       "status": "reviewed",
       "highlight": false
@@ -342,7 +342,7 @@
     {
       "title": "Osprey: Target-agnostic Pre-training Makes Stronger Drafters in Speculative Decoding",
       "tag": "草稿泛化",
-      "note": "通过剪枝获得浅层骨干网络，再利用与目标模型无关的下一 token 预训练，恢复其语言建模能力；随后，通过词表对齐、零初始化的 QKV 扩展，以及目标模型蒸馏，适配不同的目标模型。",
+      "note": "通过剪枝获得浅层骨干网络，再利用与目标模型无关的下一 Token 预训练，恢复其语言建模能力；随后，通过词表对齐、零初始化的 QKV 扩展，以及目标模型蒸馏，适配不同的目标模型。",
       "url": "https://aclanthology.org/2026.emnlp-main.1641/",
       "status": "reviewed",
       "highlight": false
@@ -350,7 +350,7 @@
     {
       "title": "SpecTr-GBV: Multi-Draft Block Verification Accelerating Speculative Decoding",
       "tag": "验证条件",
-      "note": "将**多草稿与贪心块验证（Greedy Block Verification，GBV）**统一到同一框架中。",
+      "note": "将多草稿与贪心块验证（Greedy Block Verification，GBV）统一到同一框架中。",
       "url": "https://aclanthology.org/2026.emnlp-main.1340/",
       "status": "reviewed",
       "highlight": false
@@ -359,7 +359,7 @@
   "2026/emnlp/awards": [
     {
       "title": "DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering",
-      "note": "**即使通过提示词要求大语言模型模仿特定人类社区的回答规范，它们的回答依然缺乏修辞策略上的多样性。**\n\n大语言模型还系统性地倾向于追求回答的广泛性，甚至会回应那些人类回答者选择不予回应的问题解读。",
+      "note": "即使通过提示词要求大语言模型模仿特定人类社区的回答规范，它们的回答依然缺乏修辞策略上的多样性。\n\n大语言模型还系统性地倾向于追求回答的广泛性，甚至会回应那些人类回答者选择不予回应的问题解读。",
       "url": "https://aclanthology.org/2026.emnlp-main.140/",
       "status": "reviewed",
       "highlight": false
@@ -376,7 +376,7 @@
     {
       "title": "Bridging Draft Policy Misalignment: Group Tree Optimization for Speculative Decoding",
       "tag": "草稿质量",
-      "note": "我们提出**组树优化（Group Tree Optimization，GTO）**，通过两个部分让训练目标与解码时的树形策略对齐。",
+      "note": "我们提出组树优化（Group Tree Optimization，GTO），通过两个部分让训练目标与解码时的树形策略对齐。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b6e67ae290635d0874c4cb43ba2a2cfb-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -384,7 +384,7 @@
     {
       "title": "Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling",
       "tag": "验证条件",
-      "note": "为生成分布相对验证模型分布的偏离程度设定上限，在满足这一约束的同时，提高草稿 token 的接受率。",
+      "note": "为生成分布相对验证模型分布的偏离程度设定上限，在满足这一约束的同时，提高草稿 Token 的接受率。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/abccb8a90b30d45b948360ba41f5a20f-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -392,7 +392,7 @@
     {
       "title": "Parallel Token Prediction for Language Models",
       "tag": "草稿质量",
-      "note": "把原本在模型输出后采样时引入的随机性提前到输入端。给定已有前缀和这些随机输入，后续 token 就由模型确定，因此可以一次联合预测。",
+      "note": "把原本在模型输出后采样时引入的随机性提前到输入端。给定已有前缀和这些随机输入，后续 Token 就由模型确定，因此可以一次联合预测。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0a43c96ee43ce2e3d05d393c6426c284-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -400,7 +400,7 @@
     {
       "title": "PARD: Accelerating LLM Inference with Low‑Cost PARallel Draft Model Adaptation",
       "tag": "草稿泛化",
-      "note": "跨目标模型复用和并行 token 预测的推测解码方法。",
+      "note": "跨目标模型复用和并行 Token 预测的推测解码方法。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea17f1a1685d65e66af19da44471b9ae-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -408,7 +408,7 @@
     {
       "title": "RepSpec: Structural Re-parameterized Draft Model Training for Speculative Decoding",
       "tag": "草稿质量",
-      "note": "将**结构重参数化**用于草稿模型训练。",
+      "note": "将结构重参数化用于草稿模型训练。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d70ea003729b440b89a2f958a5554c1f-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -416,7 +416,7 @@
     {
       "title": "Flatter Tokens are More Valuable for Speculative Draft Model Training",
       "tag": "草稿质量",
-      "note": "**目标模型预测分布较平坦的 token，比预测概率高度集中于少数候选的 token 更有训练价值**。",
+      "note": "目标模型预测分布较平坦的 Token，比预测概率高度集中于少数候选的 Token 更有训练价值。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/97d596ca21d0751ba2c633bad696cf7f-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -424,7 +424,7 @@
     {
       "title": "Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs",
       "tag": "草稿质量",
-      "note": "复用目标模型已有的验证结果，**无需额外调用目标模型，就能评估所有候选草稿模型**",
+      "note": "复用目标模型已有的验证结果，无需额外调用目标模型，就能评估所有候选草稿模型",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/20563b8508ba42e1b688d922e926ee26-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -432,7 +432,7 @@
     {
       "title": "Learning To Draft: Adaptive Speculative Decoding with Reinforcement Learning",
       "tag": "草稿效率",
-      "note": "直接优化**每轮起草与验证的实际吞吐量**。",
+      "note": "直接优化每轮起草与验证的实际吞吐量。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/34345e243156da67605d4b63d71c8d98-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -448,7 +448,7 @@
     {
       "title": "SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism",
       "tag": "草稿效率",
-      "note": "为可能被拒绝的 token 提前准备并行分支",
+      "note": "为可能被拒绝的 Token 提前准备并行分支",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/67089958e98b243d5cc1881ad60418b8-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -456,7 +456,7 @@
     {
       "title": "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding",
       "tag": "验证条件",
-      "note": "在可访问的分支之间重新分配概率质量，用概率质量过剩的分支补足存在缺口的分支，从而克服联合概率难以计算的问题，并显著提高每轮接受 token 数的期望值。",
+      "note": "在可访问的分支之间重新分配概率质量，用概率质量过剩的分支补足存在缺口的分支，从而克服联合概率难以计算的问题，并显著提高每轮接受 Token 数的期望值。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b06dbe97e29ba06bdfdb6949191d2591-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -473,7 +473,7 @@
   "2026/iclr/interpretability": [
     {
       "title": "Every Language Model Has a Forgery-Resistant Signature",
-      "note": "几乎所有语言模型的输出天然具有一个“椭球（ellipse）几何约束”，这个约束可以作为模型的“签名”，用于识别某段输出来自哪个模型，而且这种签名很难伪造。",
+      "note": "几乎所有语言模型的输出天然具有一个“椭球（Ellipse）几何约束”，这个约束可以作为模型的“签名”，用于识别某段输出来自哪个模型，而且这种签名很难伪造。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4c980341a65edf17e4111ccfda5bc0e9-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -482,7 +482,7 @@
   "2026/iclr/safety": [
     {
       "title": "Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts",
-      "note": "**大语言模型在无害提示词（Benign Prompts）下自发产生的欺骗行为（Self-Initiated Deception）**。",
+      "note": "大语言模型在无害提示词（Benign Prompts）下自发产生的欺骗行为（Self-Initiated Deception）。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8e5f0591943d8dae5702af12dcdcd2f6-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -491,14 +491,14 @@
   "2026/iclr/awards": [
     {
       "title": "Transformers are Inherently Succinct",
-      "note": "简单来说，**Transformer 能够用很小的模型，表达非常复杂的规则。**",
+      "note": "简单来说，Transformer 能够用很小的模型，表达非常复杂的规则。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5f7804e8855efe5554025217abc49315-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "LLMs Get Lost In Multi-Turn Conversation",
-      "note": "简单来说，**一旦 LLM 在对话中走错了方向，它就会迷失方向，并且无法恢复。**",
+      "note": "简单来说，一旦 LLM 在对话中走错了方向，它就会迷失方向，并且无法恢复。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/59f6421e64707225fdf5b28840679a07-Abstract-Conference.html",
       "status": "reviewed",
       "highlight": false
@@ -516,7 +516,7 @@
     {
       "title": "Efficient Training-Free Multi-Token Prediction via Embedding-Space Probing",
       "tag": "草稿效率",
-      "note": "利用从模型嵌入空间中动态生成的Mask Token对大语言模型进行探测，从而在**无需修改模型权重或依赖草稿模型的情况下，并行预测未来的多个 Token**。",
+      "note": "利用从模型嵌入空间中动态生成的Mask Token对大语言模型进行探测，从而在无需修改模型权重或依赖草稿模型的情况下，并行预测未来的多个 Token。",
       "url": "https://proceedings.mlr.press/v306/goel26a.html",
       "status": "reviewed",
       "highlight": false
@@ -525,14 +525,14 @@
   "2026/icml/interpretability": [
     {
       "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
-      "note": "我们对训练有素的 LatentQA 模型（我们称之为“激活预言机”，Activation Oracles，简称 AOs）在完全分布外（out-of-distribution）的环境下进行了评估，并考察了其性能如何随训练数据的多样性而扩展。",
+      "note": "我们对训练有素的 LatentQA 模型（我们称之为“激活预言机”，Activation Oracles，简称 AOs）在完全分布外（Out-Of-Distribution）的环境下进行了评估，并考察了其性能如何随训练数据的多样性而扩展。",
       "url": "https://proceedings.mlr.press/v306/karvonen26a.html",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "DecodeShare: Tracing the Shared Subspace of LLM Decode-Time Decisions",
-      "note": "解码共享子空间对 activation steering 具有实际影响：常见的 steering directions 可能与任务通用的解码通道发生重叠。",
+      "note": "解码共享子空间对 Activation Steering 具有实际影响：常见的 Steering Directions 可能与任务通用的解码通道发生重叠。",
       "url": "https://proceedings.mlr.press/v306/shao26j.html",
       "status": "reviewed",
       "highlight": false
@@ -583,7 +583,7 @@
     },
     {
       "title": "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models",
-      "note": "越狱攻击（Jailbreak Attacks）并未全面消除模型的安全特征，而是**选择性地抑制了特定的注意力头（Attention Heads）**。",
+      "note": "越狱攻击（Jailbreak Attacks）并未全面消除模型的安全特征，而是选择性地抑制了特定的注意力头（Attention Heads）。",
       "url": "https://proceedings.mlr.press/v306/yin26b.html",
       "status": "reviewed",
       "highlight": false
@@ -592,42 +592,42 @@
   "2026/icml/awards": [
     {
       "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
-      "note": "**只需放弃任意顺序生成，直接采用标准的组相对策略优化（GRPO），就能够有效激发模型的推理能力。**",
+      "note": "只需放弃任意顺序生成，直接采用标准的组相对策略优化（GRPO），就能够有效激发模型的推理能力。",
       "url": "https://proceedings.mlr.press/v306/ni26e.html",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
-      "note": "**模型可能学会掩饰自己的欺骗行为，从而逃避检测。**",
+      "note": "模型可能学会掩饰自己的欺骗行为，从而逃避检测。",
       "url": "https://proceedings.mlr.press/v306/taufeeque26a.html",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "Motion Attribution for Video Generation",
-      "note": "研究**哪些微调视频片段能够改善或损害生成视频的动态表现。**",
+      "note": "研究哪些微调视频片段能够改善或损害生成视频的动态表现。",
       "url": "https://proceedings.mlr.press/v306/wu26aq.html",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "How much can language models memorize?",
-      "note": "模型会持续记忆训练数据，直至其记忆容量达到上限。此时，**随着模型开始泛化，非预期记忆反而会减少。**",
+      "note": "模型会持续记忆训练数据，直至其记忆容量达到上限。此时，随着模型开始泛化，非预期记忆反而会减少。",
       "url": "https://proceedings.mlr.press/v306/morris26a.html",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "A Random Matrix Theory Perspective on the Consistency of Diffusion Models",
-      "note": "**即使使用同一个数据集中完全不重叠的不同子集进行训练，扩散模型在给定相同噪声种子的情况下，仍然经常生成惊人相似的图像。**",
+      "note": "即使使用同一个数据集中完全不重叠的不同子集进行训练，扩散模型在给定相同噪声种子的情况下，仍然经常生成惊人相似的图像。",
       "url": "https://proceedings.mlr.press/v306/wang26kf.html",
       "status": "reviewed",
       "highlight": false
     },
     {
       "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
-      "note": "Grokking 现象，即**模型在发生过拟合很长一段时间之后，才开始表现出泛化能力。**",
+      "note": "Grokking 现象，即模型在发生过拟合很长一段时间之后，才开始表现出泛化能力。",
       "url": "https://proceedings.mlr.press/v306/xu26bd.html",
       "status": "reviewed",
       "highlight": false

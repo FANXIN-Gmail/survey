@@ -23,8 +23,30 @@ PAPER = re.compile(
 )
 
 
+_STYLE_TAG = re.compile(r"</?(?:strong|b|em|i|u|s|del|mark|span|font)\b[^>]*>", re.I)
+_EMPHASIS = re.compile(
+    r"(\*{2,3}|~~)(.+?)\1(?!\*)"
+    r"|(?<!\*)\*(?=\S)([^*]+?)(?<!\s)\*(?!\*)"
+    r"|(?<![A-Za-z0-9_])(_{1,3})(?=\S)(.+?)(?<!\s)\4(?![A-Za-z0-9_])", re.S
+)
+_LITERAL = re.compile(r"`[^`\n]+`|\$[^$\n]+\$|https?://[^\s<>*，。；！？（）]+|\x00")
+_INITIAL = re.compile(r"(?<![A-Za-z0-9_])(?<![A-Za-z]['’])[a-z]")
+
+
+def normalize_note(text):
+    """Format prose only. Keep internal capitals, identifiers and literal spans intact."""
+    text = _STYLE_TAG.sub("", text)
+    # A single emphasis span can contain an equation or code as well as prose.
+    literals = iter(_LITERAL.findall(text))
+    text = _LITERAL.sub("\x00", text)
+    while _EMPHASIS.search(text):
+        text = _EMPHASIS.sub(lambda m: m[2] or m[3] or m[5], text)
+    text = _INITIAL.sub(lambda m: m[0].upper(), text)
+    return re.sub("\x00", lambda _: next(literals), text)
+
+
 def _record(title, tag, note, url, status="reviewed", highlight=False):
-    return dict(title=title, tag=tag, note=note, url=url, status=status, highlight=highlight)
+    return dict(title=title, tag=tag, note=normalize_note(note), url=url, status=status, highlight=highlight)
 
 
 def _plain(text):
@@ -66,7 +88,7 @@ def _readme(path):
                     lines.append(LINK.sub(r"\1", line).rstrip())
             note = "\n".join(lines).strip()
             status = "abstract" if title.startswith("AdaPLD:") and "官方摘要补写" in text else "reviewed"
-            notes.append(_record(title, tag, note, url, status, bool(RED.search(block))))
+            notes.append(_record(title, tag, note, url, status, bool(RED.search(heading))))
     return notes
 
 

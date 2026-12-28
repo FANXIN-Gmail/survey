@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 from urllib.parse import unquote, urlsplit
 from html.parser import HTMLParser
+from collect import normalize_note
 
 HERE = Path(__file__).resolve().parents[1]
 DOCS = HERE / 'docs'
@@ -53,6 +54,8 @@ def checked(data):
                 raise ValueError(key)
             if not row['note'].strip():
                 raise ValueError('Empty note in '+key)
+            if normalize_note(row['note']) != row['note']:
+                raise ValueError(f'Unformatted note in {key}: {row["title"]}')
             u=urlsplit(row['url'])
             if row['url'] and (u.scheme!='https' or u.netloc not in {
                     'aclanthology.org','proceedings.mlr.press','proceedings.iclr.cc','ojs.aaai.org'}):
@@ -128,12 +131,11 @@ def index(year, venues):
 </section>'''
 
 
-def richtext(text):
+def paragraphs(text):
     parts=[]
     for block in re.split(r'\n\s*\n',text.strip()):
         if block:
-            safe=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',ESC(block),flags=re.S)
-            parts.append('<p>'+safe.replace('\n','<br>')+'</p>')
+            parts.append('<p>'+ESC(block).replace('\n','<br>')+'</p>')
     return ''.join(parts)
 
 
@@ -154,7 +156,7 @@ def entry(row, pos, venue, aggregate):
     meta='<div class="meta">'+''.join(tags)+'</div>' if tags else ''
     return (f'<article id="{ident}" class="{"marked" if row["highlight"] else ""}">'
             f'<a class="number" href="#{ident}" aria-label="第 {pos} 篇的固定链接">{pos:02}</a>'
-            f'<div><h2 lang="en">{title}</h2>{meta}{richtext(row["note"])}</div></article>')
+            f'<div><h2 lang="en">{title}</h2>{meta}{paragraphs(row["note"])}</div></article>')
 
 
 def notebook(key, groups, has_pdf, overview=False):
