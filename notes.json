@@ -188,7 +188,7 @@
     },
     {
       "title": "TokenTiming: A Dynamic Alignment Method for Universal Speculative Decoding Model Pairs",
-      "tag": "草稿泛用",
+      "tag": "草稿泛化",
       "note": "对草稿 token 序列重新编码，得到目标模型词表下的新 token 序列，再利用 DTW 建立映射，将概率分布迁移过去，以支持推测采样。",
       "url": "https://aclanthology.org/2026.acl-long.1983/",
       "status": "reviewed",
@@ -196,7 +196,7 @@
     },
     {
       "title": "UniSpec: Training-Free Speculative Decoding for Robust LLM Acceleration Across Languages and Hardware",
-      "tag": "草稿泛用",
+      "tag": "草稿泛化",
       "note": "设备感知校准机制。\n\n置信度估计模块。\n\n改进的树扩展策略。",
       "url": "https://aclanthology.org/2026.acl-long.285/",
       "status": "reviewed",
@@ -341,7 +341,7 @@
     },
     {
       "title": "Osprey: Target-agnostic Pre-training Makes Stronger Drafters in Speculative Decoding",
-      "tag": "草稿泛用",
+      "tag": "草稿泛化",
       "note": "通过剪枝获得浅层骨干网络，再利用与目标模型无关的下一 token 预训练，恢复其语言建模能力；随后，通过词表对齐、零初始化的 QKV 扩展，以及目标模型蒸馏，适配不同的目标模型。",
       "url": "https://aclanthology.org/2026.emnlp-main.1641/",
       "status": "reviewed",
@@ -399,7 +399,7 @@
     },
     {
       "title": "PARD: Accelerating LLM Inference with Low‑Cost PARallel Draft Model Adaptation",
-      "tag": "草稿泛用",
+      "tag": "草稿泛化",
       "note": "跨目标模型复用和并行 token 预测的推测解码方法。",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea17f1a1685d65e66af19da44471b9ae-Abstract-Conference.html",
       "status": "reviewed",
@@ -447,7 +447,7 @@
     },
     {
       "title": "SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism",
-      "tag": "草稿效率。",
+      "tag": "草稿效率",
       "note": "为可能被拒绝的 token 提前准备并行分支",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/67089958e98b243d5cc1881ad60418b8-Abstract-Conference.html",
       "status": "reviewed",
