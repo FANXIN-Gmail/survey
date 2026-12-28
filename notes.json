@@ -512,6 +512,14 @@
       "url": "https://proceedings.mlr.press/v306/chen26bv.html",
       "status": "reviewed",
       "highlight": false
+    },
+    {
+      "title": "Efficient Training-Free Multi-Token Prediction via Embedding-Space Probing",
+      "tag": "草稿效率",
+      "note": "利用从模型嵌入空间中动态生成的Mask Token对大语言模型进行探测，从而在**无需修改模型权重或依赖草稿模型的情况下，并行预测未来的多个 Token**。",
+      "url": "https://proceedings.mlr.press/v306/goel26a.html",
+      "status": "reviewed",
+      "highlight": false
     }
   ],
   "2026/icml/interpretability": [
