@@ -536,6 +536,14 @@
       "url": "https://proceedings.mlr.press/v306/samarin26a.html",
       "status": "reviewed",
       "highlight": false
+    },
+    {
+      "title": "Variational Speculative Decoding: Rethinking Draft Training from Token Likelihood to Sequence Acceptance",
+      "tag": "草稿质量",
+      "note": "将草稿路径视为潜变量，将草稿模型的训练转化为变分推断问题。",
+      "url": "https://proceedings.mlr.press/v306/zou26i.html",
+      "status": "reviewed",
+      "highlight": false
     }
   ],
   "2026/icml/interpretability": [
