@@ -528,6 +528,14 @@
       "url": "https://proceedings.mlr.press/v306/chen26fm.html",
       "status": "reviewed",
       "highlight": false
+    },
+    {
+      "title": "LK Losses: Direct Acceptance Rate Optimization for Speculative Decoding",
+      "tag": "草稿质量",
+      "note": "提出了 LK 损失（LK Losses），一种直接以接受率为优化目标的特殊训练目标。",
+      "url": "https://proceedings.mlr.press/v306/samarin26a.html",
+      "status": "reviewed",
+      "highlight": false
     }
   ],
   "2026/icml/interpretability": [
